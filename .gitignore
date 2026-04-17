@@ -1,0 +1,29 @@
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+.swiftpm/
+
+# Local caches and build artifacts used in this repo
+.swift-cache/
+.xcode-derived/
+
+# Xcode user-specific data
+xcuserdata/
+*.xcuserstate
+*.xcscmblueprint
+
+# Xcode project/workspace user data
+*.xcodeproj/project.xcworkspace/xcuserdata/
+*.xcworkspace/xcuserdata/
+
+# DerivedData (when not redirected)
+DerivedData/
+
+# Test and result bundles
+*.xcresult
+
+# Ruby (for local tooling/gems)
+.bundle/
+vendor/bundle/

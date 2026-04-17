@@ -1,0 +1,59 @@
+{
+  "id": "example.game.mapper0",
+  "title": "Example Game (Mapper 0)",
+  "romFingerprint": {
+    "expectedMapper": 0,
+    "expectedPRGSize": 16384
+  },
+  "textTables": [
+    {
+      "id": "main-table",
+      "type": "json",
+      "resource": "example-main-table.json"
+    }
+  ],
+  "pointerTables": [
+    {
+      "id": "dialogue-pointers",
+      "locationStart": 0,
+      "locationEnd": 8,
+      "pointerSize": 2,
+      "baseAddress": 32768,
+      "bankMode": {
+        "type": "fixed",
+        "bank": 0
+      },
+      "entryCount": 4
+    }
+  ],
+  "textRegions": [
+    {
+      "id": "dialogue-region",
+      "name": "Dialogue",
+      "bank": 0,
+      "offsetStart": 256,
+      "offsetEnd": 4096,
+      "terminationMode": {
+        "type": "terminated",
+        "byte": "FF"
+      },
+      "pointerTableID": "dialogue-pointers"
+    }
+  ],
+  "extractionPlans": [
+    {
+      "id": "main-dialogue",
+      "regionID": "dialogue-region",
+      "tableID": "main-table",
+      "mode": "pointer-driven"
+    }
+  ],
+  "reinsertionPlans": [
+    {
+      "id": "main-dialogue-writeback",
+      "regionID": "dialogue-region",
+      "strategy": "fixedLength"
+    }
+  ],
+  "fontDefinition": null
+}
