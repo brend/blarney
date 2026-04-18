@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "4CAB867C76FDE2F12A1D722C"
+               BlueprintIdentifier = "7D48F4A516B74F260F1487A6"
                BuildableName = "NESTextCore.framework"
                BlueprintName = "NESTextCore"
                ReferencedContainer = "container:Blarney.xcodeproj">
@@ -32,7 +32,7 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "3047116F0D83013287522B53"
+               BlueprintIdentifier = "66C2EC4A3A649AB2F522536C"
                BuildableName = "NESTextCoreTests.xctest"
                BlueprintName = "NESTextCoreTests"
                ReferencedContainer = "container:Blarney.xcodeproj">

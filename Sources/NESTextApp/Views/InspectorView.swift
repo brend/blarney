@@ -4,9 +4,9 @@ import NESTextCore
 struct InspectorView: View {
     let entry: ScriptEntry?
     @Binding var editedText: String
+    @Binding var notesText: String
     let originalText: String
     let issues: [ValidationIssue]
-    let onEditedTextChange: (String) -> Void
 
     var body: some View {
         Group {
@@ -33,8 +33,14 @@ struct InspectorView: View {
                         }
 
                         GroupBox("Edited") {
-                            EntryEditorView(editedText: $editedText, onEditedTextChange: onEditedTextChange)
+                            EntryEditorView(editedText: $editedText)
                                 .frame(minHeight: 180)
+                        }
+
+                        GroupBox("Notes") {
+                            PlainTextEditor(text: $notesText)
+                                .frame(minHeight: 120)
+                                .padding(4)
                         }
 
                         GroupBox("Validation") {

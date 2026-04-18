@@ -20,6 +20,8 @@ public enum AddressTranslatorFactory {
         switch mapper {
         case 0:
             return Mapper0AddressTranslator()
+        case 1:
+            return Mapper1AddressTranslator()
         default:
             throw NESTextError.unsupportedMapper(mapper)
         }

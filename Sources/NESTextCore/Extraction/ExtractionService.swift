@@ -133,6 +133,19 @@ public final class ExtractionService {
             }
             throw NESTextError.decodeFailure("String at offset \(startOffset) missing terminator before region end")
 
+        case .bitmaskTerminated(let mask, let value):
+            var cursor = startOffset
+            var payload: [UInt8] = []
+            while cursor < region.offsetEnd && cursor < prg.count {
+                let byte = prg[cursor]
+                payload.append(byte)
+                cursor += 1
+                if (byte & mask) == value {
+                    return (decodedPayload: payload, slotBytes: payload, sourceLength: payload.count)
+                }
+            }
+            throw NESTextError.decodeFailure("String at offset \(startOffset) missing bitmask terminator before region end")
+
         case .custom:
             throw NESTextError.unsupportedFeature("Custom termination is unsupported in v1")
         }

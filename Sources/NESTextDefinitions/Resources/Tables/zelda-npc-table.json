@@ -1,0 +1,1754 @@
+{
+  "id": "zelda-npc-table",
+  "terminator": "FF",
+  "mappings": [
+    {
+      "bytes": [
+        "00"
+      ],
+      "value": "0"
+    },
+    {
+      "bytes": [
+        "01"
+      ],
+      "value": "1"
+    },
+    {
+      "bytes": [
+        "02"
+      ],
+      "value": "2"
+    },
+    {
+      "bytes": [
+        "03"
+      ],
+      "value": "3"
+    },
+    {
+      "bytes": [
+        "04"
+      ],
+      "value": "4"
+    },
+    {
+      "bytes": [
+        "05"
+      ],
+      "value": "5"
+    },
+    {
+      "bytes": [
+        "06"
+      ],
+      "value": "6"
+    },
+    {
+      "bytes": [
+        "07"
+      ],
+      "value": "7"
+    },
+    {
+      "bytes": [
+        "08"
+      ],
+      "value": "8"
+    },
+    {
+      "bytes": [
+        "09"
+      ],
+      "value": "9"
+    },
+    {
+      "bytes": [
+        "0A"
+      ],
+      "value": "a"
+    },
+    {
+      "bytes": [
+        "0B"
+      ],
+      "value": "b"
+    },
+    {
+      "bytes": [
+        "0C"
+      ],
+      "value": "c"
+    },
+    {
+      "bytes": [
+        "0D"
+      ],
+      "value": "d"
+    },
+    {
+      "bytes": [
+        "0E"
+      ],
+      "value": "e"
+    },
+    {
+      "bytes": [
+        "0F"
+      ],
+      "value": "f"
+    },
+    {
+      "bytes": [
+        "10"
+      ],
+      "value": "g"
+    },
+    {
+      "bytes": [
+        "11"
+      ],
+      "value": "h"
+    },
+    {
+      "bytes": [
+        "12"
+      ],
+      "value": "i"
+    },
+    {
+      "bytes": [
+        "13"
+      ],
+      "value": "j"
+    },
+    {
+      "bytes": [
+        "14"
+      ],
+      "value": "k"
+    },
+    {
+      "bytes": [
+        "15"
+      ],
+      "value": "l"
+    },
+    {
+      "bytes": [
+        "16"
+      ],
+      "value": "m"
+    },
+    {
+      "bytes": [
+        "17"
+      ],
+      "value": "n"
+    },
+    {
+      "bytes": [
+        "18"
+      ],
+      "value": "o"
+    },
+    {
+      "bytes": [
+        "19"
+      ],
+      "value": "p"
+    },
+    {
+      "bytes": [
+        "1A"
+      ],
+      "value": "q"
+    },
+    {
+      "bytes": [
+        "1B"
+      ],
+      "value": "r"
+    },
+    {
+      "bytes": [
+        "1C"
+      ],
+      "value": "s"
+    },
+    {
+      "bytes": [
+        "1D"
+      ],
+      "value": "t"
+    },
+    {
+      "bytes": [
+        "1E"
+      ],
+      "value": "u"
+    },
+    {
+      "bytes": [
+        "1F"
+      ],
+      "value": "v"
+    },
+    {
+      "bytes": [
+        "20"
+      ],
+      "value": "w"
+    },
+    {
+      "bytes": [
+        "21"
+      ],
+      "value": "x"
+    },
+    {
+      "bytes": [
+        "22"
+      ],
+      "value": "y"
+    },
+    {
+      "bytes": [
+        "23"
+      ],
+      "value": "z"
+    },
+    {
+      "bytes": [
+        "24"
+      ],
+      "value": "_"
+    },
+    {
+      "bytes": [
+        "25"
+      ],
+      "value": "~"
+    },
+    {
+      "bytes": [
+        "28"
+      ],
+      "value": ","
+    },
+    {
+      "bytes": [
+        "29"
+      ],
+      "value": "!"
+    },
+    {
+      "bytes": [
+        "2A"
+      ],
+      "value": "'"
+    },
+    {
+      "bytes": [
+        "2B"
+      ],
+      "value": "&"
+    },
+    {
+      "bytes": [
+        "2C"
+      ],
+      "value": "."
+    },
+    {
+      "bytes": [
+        "2D"
+      ],
+      "value": "\""
+    },
+    {
+      "bytes": [
+        "2E"
+      ],
+      "value": "?"
+    },
+    {
+      "bytes": [
+        "2F"
+      ],
+      "value": "-"
+    }
+  ],
+  "controlCodes": [
+    {
+      "name": "RAW_h26",
+      "bytes": [
+        "26"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h27",
+      "bytes": [
+        "27"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h30",
+      "bytes": [
+        "30"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h31",
+      "bytes": [
+        "31"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h32",
+      "bytes": [
+        "32"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h33",
+      "bytes": [
+        "33"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h34",
+      "bytes": [
+        "34"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h35",
+      "bytes": [
+        "35"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h36",
+      "bytes": [
+        "36"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h37",
+      "bytes": [
+        "37"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h38",
+      "bytes": [
+        "38"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h39",
+      "bytes": [
+        "39"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h3a",
+      "bytes": [
+        "3A"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h3b",
+      "bytes": [
+        "3B"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h3c",
+      "bytes": [
+        "3C"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h3d",
+      "bytes": [
+        "3D"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h3e",
+      "bytes": [
+        "3E"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "RAW_h3f",
+      "bytes": [
+        "3F"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_0",
+      "bytes": [
+        "40"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_1",
+      "bytes": [
+        "41"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_2",
+      "bytes": [
+        "42"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_3",
+      "bytes": [
+        "43"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_4",
+      "bytes": [
+        "44"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_5",
+      "bytes": [
+        "45"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_6",
+      "bytes": [
+        "46"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_7",
+      "bytes": [
+        "47"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_8",
+      "bytes": [
+        "48"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_9",
+      "bytes": [
+        "49"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_a",
+      "bytes": [
+        "4A"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_b",
+      "bytes": [
+        "4B"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_c",
+      "bytes": [
+        "4C"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_d",
+      "bytes": [
+        "4D"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_e",
+      "bytes": [
+        "4E"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_f",
+      "bytes": [
+        "4F"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_g",
+      "bytes": [
+        "50"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h",
+      "bytes": [
+        "51"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_i",
+      "bytes": [
+        "52"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_j",
+      "bytes": [
+        "53"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_k",
+      "bytes": [
+        "54"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_l",
+      "bytes": [
+        "55"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_m",
+      "bytes": [
+        "56"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_n",
+      "bytes": [
+        "57"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_o",
+      "bytes": [
+        "58"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_p",
+      "bytes": [
+        "59"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_q",
+      "bytes": [
+        "5A"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_r",
+      "bytes": [
+        "5B"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_s",
+      "bytes": [
+        "5C"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_t",
+      "bytes": [
+        "5D"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_u",
+      "bytes": [
+        "5E"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_v",
+      "bytes": [
+        "5F"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_w",
+      "bytes": [
+        "60"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_x",
+      "bytes": [
+        "61"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_y",
+      "bytes": [
+        "62"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_z",
+      "bytes": [
+        "63"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_quote",
+      "bytes": [
+        "64"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_indent",
+      "bytes": [
+        "65"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h26",
+      "bytes": [
+        "66"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h27",
+      "bytes": [
+        "67"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_comma",
+      "bytes": [
+        "68"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_bang",
+      "bytes": [
+        "69"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_apos",
+      "bytes": [
+        "6A"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_amp",
+      "bytes": [
+        "6B"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_period",
+      "bytes": [
+        "6C"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_dquote",
+      "bytes": [
+        "6D"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_qmark",
+      "bytes": [
+        "6E"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_dash",
+      "bytes": [
+        "6F"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h30",
+      "bytes": [
+        "70"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h31",
+      "bytes": [
+        "71"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h32",
+      "bytes": [
+        "72"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h33",
+      "bytes": [
+        "73"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h34",
+      "bytes": [
+        "74"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h35",
+      "bytes": [
+        "75"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h36",
+      "bytes": [
+        "76"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h37",
+      "bytes": [
+        "77"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h38",
+      "bytes": [
+        "78"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h39",
+      "bytes": [
+        "79"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h3a",
+      "bytes": [
+        "7A"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h3b",
+      "bytes": [
+        "7B"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h3c",
+      "bytes": [
+        "7C"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h3d",
+      "bytes": [
+        "7D"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h3e",
+      "bytes": [
+        "7E"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L3_h3f",
+      "bytes": [
+        "7F"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_0",
+      "bytes": [
+        "80"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_1",
+      "bytes": [
+        "81"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_2",
+      "bytes": [
+        "82"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_3",
+      "bytes": [
+        "83"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_4",
+      "bytes": [
+        "84"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_5",
+      "bytes": [
+        "85"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_6",
+      "bytes": [
+        "86"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_7",
+      "bytes": [
+        "87"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_8",
+      "bytes": [
+        "88"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_9",
+      "bytes": [
+        "89"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_a",
+      "bytes": [
+        "8A"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_b",
+      "bytes": [
+        "8B"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_c",
+      "bytes": [
+        "8C"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_d",
+      "bytes": [
+        "8D"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_e",
+      "bytes": [
+        "8E"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_f",
+      "bytes": [
+        "8F"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_g",
+      "bytes": [
+        "90"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h",
+      "bytes": [
+        "91"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_i",
+      "bytes": [
+        "92"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_j",
+      "bytes": [
+        "93"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_k",
+      "bytes": [
+        "94"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_l",
+      "bytes": [
+        "95"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_m",
+      "bytes": [
+        "96"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_n",
+      "bytes": [
+        "97"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_o",
+      "bytes": [
+        "98"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_p",
+      "bytes": [
+        "99"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_q",
+      "bytes": [
+        "9A"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_r",
+      "bytes": [
+        "9B"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_s",
+      "bytes": [
+        "9C"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_t",
+      "bytes": [
+        "9D"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_u",
+      "bytes": [
+        "9E"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_v",
+      "bytes": [
+        "9F"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_w",
+      "bytes": [
+        "A0"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_x",
+      "bytes": [
+        "A1"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_y",
+      "bytes": [
+        "A2"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_z",
+      "bytes": [
+        "A3"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_quote",
+      "bytes": [
+        "A4"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_indent",
+      "bytes": [
+        "A5"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h26",
+      "bytes": [
+        "A6"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h27",
+      "bytes": [
+        "A7"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_comma",
+      "bytes": [
+        "A8"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_bang",
+      "bytes": [
+        "A9"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_apos",
+      "bytes": [
+        "AA"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_amp",
+      "bytes": [
+        "AB"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_period",
+      "bytes": [
+        "AC"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_dquote",
+      "bytes": [
+        "AD"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_qmark",
+      "bytes": [
+        "AE"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_dash",
+      "bytes": [
+        "AF"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h30",
+      "bytes": [
+        "B0"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h31",
+      "bytes": [
+        "B1"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h32",
+      "bytes": [
+        "B2"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h33",
+      "bytes": [
+        "B3"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h34",
+      "bytes": [
+        "B4"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h35",
+      "bytes": [
+        "B5"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h36",
+      "bytes": [
+        "B6"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h37",
+      "bytes": [
+        "B7"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h38",
+      "bytes": [
+        "B8"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h39",
+      "bytes": [
+        "B9"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h3a",
+      "bytes": [
+        "BA"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h3b",
+      "bytes": [
+        "BB"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h3c",
+      "bytes": [
+        "BC"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h3d",
+      "bytes": [
+        "BD"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h3e",
+      "bytes": [
+        "BE"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "L2_h3f",
+      "bytes": [
+        "BF"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_0",
+      "bytes": [
+        "C0"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_1",
+      "bytes": [
+        "C1"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_2",
+      "bytes": [
+        "C2"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_3",
+      "bytes": [
+        "C3"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_4",
+      "bytes": [
+        "C4"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_5",
+      "bytes": [
+        "C5"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_6",
+      "bytes": [
+        "C6"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_7",
+      "bytes": [
+        "C7"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_8",
+      "bytes": [
+        "C8"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_9",
+      "bytes": [
+        "C9"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_a",
+      "bytes": [
+        "CA"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_b",
+      "bytes": [
+        "CB"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_c",
+      "bytes": [
+        "CC"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_d",
+      "bytes": [
+        "CD"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_e",
+      "bytes": [
+        "CE"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_f",
+      "bytes": [
+        "CF"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_g",
+      "bytes": [
+        "D0"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h",
+      "bytes": [
+        "D1"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_i",
+      "bytes": [
+        "D2"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_j",
+      "bytes": [
+        "D3"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_k",
+      "bytes": [
+        "D4"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_l",
+      "bytes": [
+        "D5"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_m",
+      "bytes": [
+        "D6"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_n",
+      "bytes": [
+        "D7"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_o",
+      "bytes": [
+        "D8"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_p",
+      "bytes": [
+        "D9"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_q",
+      "bytes": [
+        "DA"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_r",
+      "bytes": [
+        "DB"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_s",
+      "bytes": [
+        "DC"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_t",
+      "bytes": [
+        "DD"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_u",
+      "bytes": [
+        "DE"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_v",
+      "bytes": [
+        "DF"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_w",
+      "bytes": [
+        "E0"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_x",
+      "bytes": [
+        "E1"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_y",
+      "bytes": [
+        "E2"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_z",
+      "bytes": [
+        "E3"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_quote",
+      "bytes": [
+        "E4"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_indent",
+      "bytes": [
+        "E5"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h26",
+      "bytes": [
+        "E6"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h27",
+      "bytes": [
+        "E7"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_comma",
+      "bytes": [
+        "E8"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_bang",
+      "bytes": [
+        "E9"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_apos",
+      "bytes": [
+        "EA"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_amp",
+      "bytes": [
+        "EB"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_period",
+      "bytes": [
+        "EC"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_dquote",
+      "bytes": [
+        "ED"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_qmark",
+      "bytes": [
+        "EE"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_dash",
+      "bytes": [
+        "EF"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h30",
+      "bytes": [
+        "F0"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h31",
+      "bytes": [
+        "F1"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h32",
+      "bytes": [
+        "F2"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h33",
+      "bytes": [
+        "F3"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h34",
+      "bytes": [
+        "F4"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h35",
+      "bytes": [
+        "F5"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h36",
+      "bytes": [
+        "F6"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h37",
+      "bytes": [
+        "F7"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h38",
+      "bytes": [
+        "F8"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h39",
+      "bytes": [
+        "F9"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h3a",
+      "bytes": [
+        "FA"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h3b",
+      "bytes": [
+        "FB"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h3c",
+      "bytes": [
+        "FC"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h3d",
+      "bytes": [
+        "FD"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h3e",
+      "bytes": [
+        "FE"
+      ],
+      "parameterLength": 0
+    },
+    {
+      "name": "END_h3f",
+      "bytes": [
+        "FF"
+      ],
+      "parameterLength": 0
+    }
+  ]
+}

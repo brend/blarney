@@ -1,0 +1,60 @@
+{
+  "id": "zelda.eu.npc.mapper1",
+  "title": "The Legend of Zelda (Europe) - NPC Text",
+  "romFingerprint": {
+    "expectedMapper": 1,
+    "expectedPRGSize": 131072
+  },
+  "textTables": [
+    {
+      "id": "zelda-npc-table",
+      "type": "json",
+      "resource": "zelda-npc-table.json"
+    }
+  ],
+  "pointerTables": [
+    {
+      "id": "npc-pointers",
+      "locationStart": 16384,
+      "locationEnd": 16460,
+      "pointerSize": 2,
+      "baseAddress": 32768,
+      "bankMode": {
+        "type": "fixed",
+        "bank": 1
+      },
+      "entryCount": 38
+    }
+  ],
+  "textRegions": [
+    {
+      "id": "npc-text",
+      "name": "NPC Text",
+      "bank": 1,
+      "offsetStart": 16460,
+      "offsetEnd": 17826,
+      "terminationMode": {
+        "type": "bitmaskTerminated",
+        "mask": "C0",
+        "value": "C0"
+      },
+      "pointerTableID": "npc-pointers"
+    }
+  ],
+  "extractionPlans": [
+    {
+      "id": "npc-dialogue",
+      "regionID": "npc-text",
+      "tableID": "zelda-npc-table",
+      "mode": "pointer-driven"
+    }
+  ],
+  "reinsertionPlans": [
+    {
+      "id": "npc-dialogue-writeback",
+      "regionID": "npc-text",
+      "strategy": "fixedLength"
+    }
+  ],
+  "fontDefinition": null
+}

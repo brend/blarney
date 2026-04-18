@@ -23,7 +23,7 @@ Pure Swift domain engine.
 Responsibilities:
 
 - NES header parsing and ROM loading
-- PRG address translation (mapper-0 in v1)
+- PRG address translation (mapper 0 and 1 in v1)
 - table parsing + text codec
 - pointer-driven text extraction
 - token-based script model
@@ -96,7 +96,7 @@ Primary files:
 
 ## v1 Constraints (Intentional)
 
-- mapper support: mapper 0 only
+- mapper support: mapper 0 and mapper 1
 - extraction: pointer-driven only
 - pointer width: 16-bit only
 - reinsertion strategy: fixed-length only

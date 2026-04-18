@@ -58,6 +58,20 @@ public final class ReinsertionService {
                 slotBytes = encoded
             case .terminated(let terminator):
                 slotBytes = encoded + [terminator]
+            case .bitmaskTerminated(let mask, let value):
+                guard let last = encoded.last else {
+                    errors.append("\(entry.key) is empty; bitmask-terminated strings require a final byte")
+                    continue
+                }
+                if (last & mask) != value {
+                    errors.append("\(entry.key) must end with a byte matching mask \(String(format: "%02X", mask)) == \(String(format: "%02X", value))")
+                    continue
+                }
+                if encoded.dropLast().contains(where: { ($0 & mask) == value }) {
+                    errors.append("\(entry.key) contains an early bitmask terminator before the final byte")
+                    continue
+                }
+                slotBytes = encoded
             case .custom:
                 errors.append("Custom termination mode unsupported for \(entry.key)")
                 continue

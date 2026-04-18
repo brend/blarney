@@ -27,3 +27,4 @@ DerivedData/
 # Ruby (for local tooling/gems)
 .bundle/
 vendor/bundle/
+roms/

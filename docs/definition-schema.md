@@ -104,12 +104,18 @@ Supported forms:
 ```
 
 ```json
+{ "type": "bitmaskTerminated", "mask": "C0", "value": "C0" }
+```
+
+```json
 { "type": "custom" }
 ```
 
 Notes:
 
 - `byte` accepts integer `0..255` or hex string (`"FF"`, `"0xFF"`, `"$FF"`)
+- `mask`/`value` accept integer `0..255` or hex string forms
+- `bitmaskTerminated` ends an entry when `(byte & mask) == value`
 - `custom` parses but is not executable in v1 extraction/reinsertion
 
 ## `pointerTables[]`

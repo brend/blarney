@@ -33,6 +33,10 @@ let package = Package(
             resources: [
                 .process("Fixtures")
             ]
+        ),
+        .testTarget(
+            name: "NESTextAppTests",
+            dependencies: ["NESTextApp", "NESTextCore", "NESTextDefinitions"]
         )
     ]
 )

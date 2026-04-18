@@ -50,6 +50,32 @@ public final class ValidationService {
             encodedLengthForWrite = encoded.count
         case .terminated:
             encodedLengthForWrite = encoded.count + 1
+        case .bitmaskTerminated(let mask, let value):
+            guard let last = encoded.last else {
+                issues.append(ValidationIssue(entryID: entry.id, message: "Bitmask-terminated entry cannot be empty", severity: .error))
+                return issues
+            }
+            if (last & mask) != value {
+                issues.append(
+                    ValidationIssue(
+                        entryID: entry.id,
+                        message: "Final byte must satisfy mask \(String(format: "%02X", mask)) == \(String(format: "%02X", value))",
+                        severity: .error
+                    )
+                )
+                return issues
+            }
+            if encoded.dropLast().contains(where: { ($0 & mask) == value }) {
+                issues.append(
+                    ValidationIssue(
+                        entryID: entry.id,
+                        message: "Entry contains an early bitmask terminator before the final byte",
+                        severity: .error
+                    )
+                )
+                return issues
+            }
+            encodedLengthForWrite = encoded.count
         case .custom:
             issues.append(ValidationIssue(entryID: entry.id, message: "Custom termination mode is unsupported in v1", severity: .error))
             return issues

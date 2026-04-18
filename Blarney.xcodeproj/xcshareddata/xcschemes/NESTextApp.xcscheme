@@ -14,7 +14,7 @@
             buildForAnalyzing = "YES">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "82CEF85A9FE0CCC57F9BD406"
+               BlueprintIdentifier = "85F677867D02F4696D09249C"
                BuildableName = "NESTextApp.app"
                BlueprintName = "NESTextApp"
                ReferencedContainer = "container:Blarney.xcodeproj">
@@ -30,7 +30,7 @@
       <MacroExpansion>
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "82CEF85A9FE0CCC57F9BD406"
+            BlueprintIdentifier = "85F677867D02F4696D09249C"
             BuildableName = "NESTextApp.app"
             BlueprintName = "NESTextApp"
             ReferencedContainer = "container:Blarney.xcodeproj">
@@ -41,7 +41,7 @@
             skipped = "NO">
             <BuildableReference
                BuildableIdentifier = "primary"
-               BlueprintIdentifier = "3047116F0D83013287522B53"
+               BlueprintIdentifier = "66C2EC4A3A649AB2F522536C"
                BuildableName = "NESTextCoreTests.xctest"
                BlueprintName = "NESTextCoreTests"
                ReferencedContainer = "container:Blarney.xcodeproj">
@@ -63,7 +63,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "82CEF85A9FE0CCC57F9BD406"
+            BlueprintIdentifier = "85F677867D02F4696D09249C"
             BuildableName = "NESTextApp.app"
             BlueprintName = "NESTextApp"
             ReferencedContainer = "container:Blarney.xcodeproj">
@@ -80,7 +80,7 @@
          runnableDebuggingMode = "0">
          <BuildableReference
             BuildableIdentifier = "primary"
-            BlueprintIdentifier = "82CEF85A9FE0CCC57F9BD406"
+            BlueprintIdentifier = "85F677867D02F4696D09249C"
             BuildableName = "NESTextApp.app"
             BlueprintName = "NESTextApp"
             ReferencedContainer = "container:Blarney.xcodeproj">

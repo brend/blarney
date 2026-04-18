@@ -29,6 +29,27 @@ protocol PatchExportServing {
     func exportIPS(original: NESRom, modified: NESRom) throws -> Data
 }
 
+enum ScriptTransferFormat: String {
+    case json
+    case csv
+
+    static func from(url: URL) throws -> ScriptTransferFormat {
+        switch url.pathExtension.lowercased() {
+        case "json":
+            return .json
+        case "csv":
+            return .csv
+        default:
+            throw NESTextError.validationFailure("Unsupported script format: .\(url.pathExtension)")
+        }
+    }
+}
+
+protocol ScriptTransferServing {
+    func exportEntries(_ entries: [ScriptEntryRecord], as format: ScriptTransferFormat) throws -> Data
+    func importEntries(from data: Data, format: ScriptTransferFormat) throws -> [ScriptEntryRecord]
+}
+
 final class ROMImportService: ROMImportServing {
     func importROM(from url: URL) throws -> NESRom {
         try ROMLoader.load(url: url)

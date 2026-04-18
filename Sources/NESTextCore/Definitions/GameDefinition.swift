@@ -103,17 +103,21 @@ public struct TextRegionDefinition: Codable, Equatable {
 public enum TerminationMode: Codable, Equatable {
     case fixedLength(length: Int)
     case terminated(byte: UInt8)
+    case bitmaskTerminated(mask: UInt8, value: UInt8)
     case custom
 
     private enum CodingKeys: String, CodingKey {
         case type
         case length
         case byte
+        case mask
+        case value
     }
 
     private enum Kind: String, Codable {
         case fixedLength
         case terminated
+        case bitmaskTerminated
         case custom
     }
 
@@ -127,6 +131,10 @@ public enum TerminationMode: Codable, Equatable {
         case .terminated:
             let rawByte = try decodeFlexibleByte(from: container, forKey: .byte)
             self = .terminated(byte: rawByte)
+        case .bitmaskTerminated:
+            let mask = try decodeFlexibleByte(from: container, forKey: .mask)
+            let value = try decodeFlexibleByte(from: container, forKey: .value)
+            self = .bitmaskTerminated(mask: mask, value: value)
         case .custom:
             self = .custom
         }
@@ -141,6 +149,10 @@ public enum TerminationMode: Codable, Equatable {
         case .terminated(let byte):
             try container.encode(Kind.terminated, forKey: .type)
             try container.encode(byte, forKey: .byte)
+        case .bitmaskTerminated(let mask, let value):
+            try container.encode(Kind.bitmaskTerminated, forKey: .type)
+            try container.encode(mask, forKey: .mask)
+            try container.encode(value, forKey: .value)
         case .custom:
             try container.encode(Kind.custom, forKey: .type)
         }

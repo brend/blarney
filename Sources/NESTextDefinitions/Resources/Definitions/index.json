@@ -1,5 +1,6 @@
 {
   "definitions": [
-    "game-example.json"
+    "game-example.json",
+    "zelda-eu-npc.json"
   ]
 }

@@ -7,111 +7,117 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
-		001F81FACBBCA38BF69A42F4 /* ROMFingerprinting.swift in Sources */ = {isa = PBXBuildFile; fileRef = ED05A3929C47D01C3244CA35 /* ROMFingerprinting.swift */; };
-		0291C3EECD8455F2214612FD /* NESTextCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB2F6226A0209EF5D5A09E16 /* NESTextCore.framework */; };
-		05BC1E835AFF205F88700088 /* ReinsertionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9D821113D200116BED562252 /* ReinsertionService.swift */; };
-		090271ED9E59CC2E01156830 /* NESTextCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = BB2F6226A0209EF5D5A09E16 /* NESTextCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		0C057345C3F590A03229BD97 /* NESHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0DC0EA7B9E688C29ABA593A1 /* NESHeader.swift */; };
-		0FDFCDDE8760840D4594CA5F /* ROMLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8266FDD893E8992C1E9E8392 /* ROMLoader.swift */; };
-		12016EA294DC00AB51AC9A20 /* NESTextDefinitions.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = B47E6C9E9D7D324714DE1300 /* NESTextDefinitions.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
-		140B95299474CBB4F7ABB56B /* Mapper0AddressTranslator.swift in Sources */ = {isa = PBXBuildFile; fileRef = F6198710FF0E712DEC6123DC /* Mapper0AddressTranslator.swift */; };
-		15ACE5FFB2181CE960CF33B5 /* InspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 86E2619E81066990FF2B87ED /* InspectorView.swift */; };
-		188803FFA79F3D84E1D0B4DA /* NESHeaderParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D460FCAC9F2C67BA13A241A /* NESHeaderParserTests.swift */; };
-		1B4CD8C8D0B293F6F27A148A /* EscapeTextSyntax.swift in Sources */ = {isa = PBXBuildFile; fileRef = D54F0FA7A7112C2E7F5699DC /* EscapeTextSyntax.swift */; };
-		1DE6581E2B8AD7E9A24A5F01 /* ScriptListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0CD41CCE76569E911BF35518 /* ScriptListView.swift */; };
-		1F09BED4BEAAA50F1425C044 /* TextCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = A33012F48B92A350FD28E90E /* TextCodec.swift */; };
-		234B2F938C2BB0020F918D85 /* NESTextCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB2F6226A0209EF5D5A09E16 /* NESTextCore.framework */; };
-		245AE7C3C5D1CE71ED6BF131 /* EntryEditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = F92EBB40DF73ED9F4DEAF6FE /* EntryEditorViewModel.swift */; };
-		25C9CB8720A60E173239551E /* ScriptBrowserViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1FA553B968338129CD1A44F /* ScriptBrowserViewModel.swift */; };
-		27EEA2FD630FF8EDFB76E83D /* IPSWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D5ADFFAC4A818C7E2FACBED /* IPSWriter.swift */; };
-		290C18BB96055AF04089A299 /* TextRegion.swift in Sources */ = {isa = PBXBuildFile; fileRef = B71F2F310AB48B7D6D372F47 /* TextRegion.swift */; };
-		2A875D745F519492C6EAEB2A /* ExtractionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 59B310832FF19880CBC3AC7B /* ExtractionServiceTests.swift */; };
-		363AB9F8FAC968C9118CA5F4 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E17E948D3BC2D9DFFA9C1730 /* Cocoa.framework */; };
-		3967339142DB54993BB19155 /* AppCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 590C28C46707B1FA607A4C36 /* AppCommands.swift */; };
-		4AA2AC026F2F6A133DDDCDAA /* ReinsertionStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7E78ACA2B00D41F2B6E5762C /* ReinsertionStrategy.swift */; };
-		4AADBF4D9255D9F1B4E08E68 /* ScriptModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9A9A7E16BB3742EE9E57E425 /* ScriptModels.swift */; };
-		57BAD58270411F66897DA4BF /* ROMDataAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = B2C066DE2F04A46A06CAE842 /* ROMDataAccess.swift */; };
-		68F22C1D5348EF2FAE0D2056 /* ProjectController.swift in Sources */ = {isa = PBXBuildFile; fileRef = F377E513A6E51D86C94FB119 /* ProjectController.swift */; };
-		69C3E5B397C2A56686EA8487 /* ValidationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 938217C145B4FFFFC9557AAB /* ValidationService.swift */; };
-		6D70A2BAADCE3E45C3DEA81C /* DefaultTextCodecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = F476699D0A35EDE94290A00B /* DefaultTextCodecTests.swift */; };
-		743570B658F90AA172E2BFCF /* ROMInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = C3A9232F1A48A25E2659F035 /* ROMInfo.swift */; };
-		771FB3D3B343C8E4482AFEB7 /* ValidationIssue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4AECC0379BB626052D76ECFA /* ValidationIssue.swift */; };
-		78ACE0D7586F389FBD36D08F /* BPSWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = D39FDA1151400526E5BF062F /* BPSWriter.swift */; };
-		7AFFCB20CDB255B62E007A61 /* NESHeaderParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4D15D0962EC52CE895FFFB9D /* NESHeaderParser.swift */; };
-		8516D0BC9F41BBC2C9DFFFB2 /* TextTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = CF1574DEC88C5080CB7F1503 /* TextTable.swift */; };
-		8D258B308F3B9F1337826636 /* NESTextDefinitions.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = B47E6C9E9D7D324714DE1300 /* NESTextDefinitions.framework */; };
-		8EB707068323A589DA4A9F3D /* example-main-table.json in Resources */ = {isa = PBXBuildFile; fileRef = C0A9B8B81E198373143836AA /* example-main-table.json */; };
-		90F37E1B4F547F9549C98B73 /* index.json in Resources */ = {isa = PBXBuildFile; fileRef = B589F3A4CBA233F46FCCFF23 /* index.json */; };
-		91DE1F706630622B19D1F813 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 342D9C5848CC2C790367B950 /* SidebarView.swift */; };
-		945CDE3FD6C7058A639417A8 /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0382CD8D067109D1002734E7 /* MainWindowView.swift */; };
-		9481AB94A032071AEC3A456E /* DefinitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A20EFA06E3FD8EF6E64A4AD /* DefinitionService.swift */; };
-		94FBC9AD0700CE9339C37276 /* game-example.json in Resources */ = {isa = PBXBuildFile; fileRef = 8B858EBF82617CFB1D8CD563 /* game-example.json */; };
-		96BD1E5EF2DEB1A2044A3921 /* ApplicationServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = E8C84BF2D7CDFAA869A1A9BF /* ApplicationServices.swift */; };
-		9C3DFAF9C651314F52DCE3D6 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E17E948D3BC2D9DFFA9C1730 /* Cocoa.framework */; };
-		9DE96077A065E52A312E87F5 /* TextToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = AFC5E0F5FEB35AB257BA763C /* TextToken.swift */; };
-		9FBD15DA7B751B846CCBB343 /* ScriptProjectDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA257CECE45DBB47A1E0221D /* ScriptProjectDocument.swift */; };
-		A8F6CC912EE6E50DABD32154 /* NESRom.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8630B8106A1AB3367C3D65EB /* NESRom.swift */; };
-		AA5F4918144CC1E6E36317D9 /* AddressTranslator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9731E51A91A2610AA500C203 /* AddressTranslator.swift */; };
-		AC7570A2187ED6A018434067 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E17E948D3BC2D9DFFA9C1730 /* Cocoa.framework */; };
-		AD55AC177FDF5E261936417D /* TableLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = D51325226D395B5800A42101 /* TableLoader.swift */; };
-		AD9AD892898BC92C53DC1541 /* TestHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5DCA9E02FA8000708712FFB3 /* TestHelpers.swift */; };
-		B41463738A3657AA75508681 /* ReinsertionReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6EF0FF162D72431ECE1B1C74 /* ReinsertionReport.swift */; };
-		B581EBF0537909F9391EA3AA /* NESTextError.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF61D5B6E0FE8E1A3936B9AF /* NESTextError.swift */; };
-		B745EDCA42FEE9B5155AD322 /* NESTextCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = BB2F6226A0209EF5D5A09E16 /* NESTextCore.framework */; };
-		B97E9FC8F6C0EA5E3F77CB57 /* GameDefinition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F44623056809C5CC2AF347F /* GameDefinition.swift */; };
-		BA756E2D45BB4F761A7C815B /* PatchExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = AB7247DFB2354DA33E1BDBEF /* PatchExportService.swift */; };
-		C22834185BEBD2E6638CF739 /* NESTextApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E248220DC9FC65FAAFB846BC /* NESTextApp.swift */; };
-		C4FCC9F3055A42DC82EF66FF /* EntryEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B7419AD134C22F35215C0BED /* EntryEditorView.swift */; };
-		C83B8F424B1B0F0046347441 /* ValidationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 41E204063985DD9B9FD2708A /* ValidationListView.swift */; };
-		C92F71EA95C07A5091967786 /* sample_slice.bin in Resources */ = {isa = PBXBuildFile; fileRef = AC6E02FC6A03715F91B0B845 /* sample_slice.bin */; };
-		CA6D36E2F976AD48B2833905 /* PointerTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = F29603E45B27CC382E0104C7 /* PointerTable.swift */; };
-		D525E5A9C5FBD3C3E67D3ACC /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = E17E948D3BC2D9DFFA9C1730 /* Cocoa.framework */; };
-		E4ED67D128B6F1F98D7C3AE6 /* DefaultTextCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = C72E42C908101D4B9203A9DE /* DefaultTextCodec.swift */; };
-		E63E51CEF8A04CF0A623408D /* ExtractionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C0352CB5615F4C9AD1E31568 /* ExtractionService.swift */; };
-		EC80171B37042A740C4B82C0 /* ScriptProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1C1C8EEE4609E1DA62572AE /* ScriptProject.swift */; };
-		F9223F5BF1B07A0E4BC69DB3 /* ReinsertionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3640EB02C826EAB496F19A34 /* ReinsertionServiceTests.swift */; };
+		0226EC97846CEDF65D63DB64 /* NESTextCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3515510D51D0F5EFB50C7F8E /* NESTextCore.framework */; };
+		052855D98AE43281315CBC0F /* NESHeaderParser.swift in Sources */ = {isa = PBXBuildFile; fileRef = A8811A437FA7513054EF28DC /* NESHeaderParser.swift */; };
+		0CD1EEC39AE2BD346763183E /* NESHeaderParserTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = FB775B16C362CC935D37B9F0 /* NESHeaderParserTests.swift */; };
+		0DA9A5BEF01FBCD5AFE2DFB5 /* index.json in Resources */ = {isa = PBXBuildFile; fileRef = 32D9918AB22D7F40A2B87C2B /* index.json */; };
+		0F5AAAB8CE0B0543D9580CE0 /* NESTextError.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6184F54E76EA52B22CD06ED9 /* NESTextError.swift */; };
+		123E96B406C2E5839E4CCA29 /* Mapper0AddressTranslator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69082FBBF690F9460D931AEA /* Mapper0AddressTranslator.swift */; };
+		124EE86DE094A43013EF3DE2 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 85A9FA9C761C1D5AF348D1F9 /* Cocoa.framework */; };
+		15676D2022D98DB1B67E019F /* ReinsertionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5728F9AB953ABEF780BC444C /* ReinsertionServiceTests.swift */; };
+		1779B23FBC4BC9C8FD09CB8B /* sample_slice.bin in Resources */ = {isa = PBXBuildFile; fileRef = 200848D647A338EA3DF37681 /* sample_slice.bin */; };
+		1D2E873075E48CCF214D43CB /* NESTextApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = 18093D684605E4D0951326E8 /* NESTextApp.swift */; };
+		2076BB14B022126C58D19106 /* ReinsertionStrategy.swift in Sources */ = {isa = PBXBuildFile; fileRef = AF180D42D2226D08914462EC /* ReinsertionStrategy.swift */; };
+		23A3AEF4E02F62E5EAB27FCA /* ROMInfo.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25F089BB6F559A7B8AAD505C /* ROMInfo.swift */; };
+		292EEB7DEF22CF83EDA44AC1 /* ReinsertionPreflightView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 790A73A89D2B2CA35DDE8895 /* ReinsertionPreflightView.swift */; };
+		2B4D1D21892111202879C083 /* NESRom.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5944E79EE1570803279375C8 /* NESRom.swift */; };
+		2CD4EF1833BD975843677E6C /* ScriptBrowserViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0C1C551B52C2BDA555B538FA /* ScriptBrowserViewModel.swift */; };
+		2DB61438DC070243BA722060 /* zelda-npc-table.json in Resources */ = {isa = PBXBuildFile; fileRef = 61E6548BAD523F1C82204F1C /* zelda-npc-table.json */; };
+		349A2DEE380A55DA287F4954 /* EntryEditorViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8931CB1E2441D48F48E55EAD /* EntryEditorViewModel.swift */; };
+		398E25FE3A68C987DF3C82E5 /* ROMDataAccess.swift in Sources */ = {isa = PBXBuildFile; fileRef = BEA481CE9EF8F116D8FC7552 /* ROMDataAccess.swift */; };
+		3FDA2682DB34F6DEE6DF2B0E /* DefaultTextCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F06AAF62047E107B0645A08 /* DefaultTextCodec.swift */; };
+		417982F087FC0AB601742479 /* ScriptListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = EAB7F14697FBE2C81E58012D /* ScriptListView.swift */; };
+		440D7CF98D56048C78C98034 /* ROMLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = B8DFD156EBDA39B65076E3F8 /* ROMLoader.swift */; };
+		492F6C655AE273F7B5D0D335 /* InspectorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7AFD12FA64A7580C2256AD5B /* InspectorView.swift */; };
+		4D69265C7898CFEEFEDB704A /* DefaultTextCodecTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 36FB92429AF74FF06A3F9677 /* DefaultTextCodecTests.swift */; };
+		4D8A37ACC7AC3C6B599C4508 /* TextTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5E8DF1481DBD35725971A529 /* TextTable.swift */; };
+		52B5B88E904D0197255CF800 /* SidebarView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8789E9ACBF06A77A08E9F813 /* SidebarView.swift */; };
+		5651A90D24946B4D1A53DCA6 /* BPSWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = A51DB0B5F6D3D76687201113 /* BPSWriter.swift */; };
+		578B50CD70A3F72CA403D33F /* NESTextDefinitions.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3454C2BBFC2696373F9044CE /* NESTextDefinitions.framework */; };
+		5B8DE5672F4A40946DA1BD0B /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 85A9FA9C761C1D5AF348D1F9 /* Cocoa.framework */; };
+		5BC44C5EABD07C6379839C45 /* ValidationService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 22770574E6668F3B7B7635C1 /* ValidationService.swift */; };
+		6708623602B3A05DF0E642BB /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 85A9FA9C761C1D5AF348D1F9 /* Cocoa.framework */; };
+		6A79197A291EF13C3F078C94 /* TestHelpers.swift in Sources */ = {isa = PBXBuildFile; fileRef = 04B98F99BDCA79E46C8B376E /* TestHelpers.swift */; };
+		6BE12F33C3793BCB214C2BC3 /* ReinsertionReport.swift in Sources */ = {isa = PBXBuildFile; fileRef = E29F1AEF9B41BD49EAC07624 /* ReinsertionReport.swift */; };
+		6C89137DB9B2176C1D1370A2 /* ExtractionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1FF5231D762C960C03A6537D /* ExtractionService.swift */; };
+		7257D6E2C5057919E7C8D438 /* zelda-eu-npc.json in Resources */ = {isa = PBXBuildFile; fileRef = 64F029A97A2C274878BE2DC0 /* zelda-eu-npc.json */; };
+		73562A6AB8E667082FE19B1E /* MainWindowView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 776347B58EDC976F74A88DA2 /* MainWindowView.swift */; };
+		752CBDA3AE40BA5B8828432F /* TextRegion.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0E9AEBDC018CDF9BD9BE02A2 /* TextRegion.swift */; };
+		7900D6670F64889375B19675 /* ScriptTransferService.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4A620A9F7661B1DAA437C08 /* ScriptTransferService.swift */; };
+		801B143BE2C4AF51733747BD /* GameDefinition.swift in Sources */ = {isa = PBXBuildFile; fileRef = C2163FC633F42051060BCA58 /* GameDefinition.swift */; };
+		80F060697C484A16748DCA92 /* Mapper1AddressTranslatorTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = AEAED4C39DB2CF038A048CB5 /* Mapper1AddressTranslatorTests.swift */; };
+		89224E532EFF9F6BEE7D5DEB /* NESTextCore.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3515510D51D0F5EFB50C7F8E /* NESTextCore.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		90FCF6EEA1E1819C978984A3 /* NESTextCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3515510D51D0F5EFB50C7F8E /* NESTextCore.framework */; };
+		98D1AD14DBFFD7F2B4834A01 /* game-example.json in Resources */ = {isa = PBXBuildFile; fileRef = 41EF2B2F42581ABD8C712E6D /* game-example.json */; };
+		9A754579CCF8513CB1257D39 /* EscapeTextSyntax.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9BB73A75E47A56C827585A1F /* EscapeTextSyntax.swift */; };
+		9B23D667B0B90CF3819612E0 /* ApplicationServices.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9ED2F739BE0661ACBCC8DC4C /* ApplicationServices.swift */; };
+		A2CAED3BD6C40DF511CE0F70 /* AddressTranslator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 63E5E9C95B544EAAF0739290 /* AddressTranslator.swift */; };
+		A4D6C5E206C3B755E90A6078 /* DefinitionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = EFA1F35E7DE1ED319B5812DC /* DefinitionService.swift */; };
+		A8C59859B500AEF5D2CF7E50 /* ScriptProject.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4CFD248061C84F8CF5C4D208 /* ScriptProject.swift */; };
+		A9AD20FBD2E535C0AFFC8455 /* ValidationIssue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 29959E93C471BCB553D63EB5 /* ValidationIssue.swift */; };
+		AACB89F12ED28C57F00AAE65 /* Cocoa.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 85A9FA9C761C1D5AF348D1F9 /* Cocoa.framework */; };
+		ABC82485A075875342C5CB39 /* ScriptProjectDocument.swift in Sources */ = {isa = PBXBuildFile; fileRef = 69BE5CF302A0358AE3403A14 /* ScriptProjectDocument.swift */; };
+		C2670C495723B3EB1F2C4DBA /* PatchExportService.swift in Sources */ = {isa = PBXBuildFile; fileRef = 817B10AF969A4E58193CDA49 /* PatchExportService.swift */; };
+		C5723BFD265877564CA51818 /* TextCodec.swift in Sources */ = {isa = PBXBuildFile; fileRef = E88917F9A51592529DB32C74 /* TextCodec.swift */; };
+		C5D767BDA6E2ACB17B81CFC7 /* EntryEditorView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0D7494824118C673BF799777 /* EntryEditorView.swift */; };
+		CA2761B91A2585F9FDA386CA /* IPSWriter.swift in Sources */ = {isa = PBXBuildFile; fileRef = 680BFC3E0E9960AB84906396 /* IPSWriter.swift */; };
+		CDA2B40A8536FDB5C765E60F /* Mapper1AddressTranslator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6125900C9F40587A61693AA2 /* Mapper1AddressTranslator.swift */; };
+		D55F84DB0F5739B4BB19EA54 /* NESTextDefinitions.framework in Embed Frameworks */ = {isa = PBXBuildFile; fileRef = 3454C2BBFC2696373F9044CE /* NESTextDefinitions.framework */; settings = {ATTRIBUTES = (CodeSignOnCopy, RemoveHeadersOnCopy, ); }; };
+		D66FE30937717B7DD8118A74 /* ProjectController.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1EFB39A5618145B0E0F6F310 /* ProjectController.swift */; };
+		DACCDB70E19F235C6CB12672 /* AppCommands.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8E5792CFAC0B641226916BE6 /* AppCommands.swift */; };
+		DCD817CFA44C1FDCB55CEF13 /* NESTextCore.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 3515510D51D0F5EFB50C7F8E /* NESTextCore.framework */; };
+		DD5AB9A64EDB7D6EA56EE373 /* ROMFingerprinting.swift in Sources */ = {isa = PBXBuildFile; fileRef = D4E866D01F24BFEE8A9A3D6E /* ROMFingerprinting.swift */; };
+		DFD7718E153B3A8A15412582 /* ScriptModels.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D276EDBDBB82EC0609EA0F9 /* ScriptModels.swift */; };
+		E6B1D2E2D7081AF9C17E5A70 /* TextToken.swift in Sources */ = {isa = PBXBuildFile; fileRef = 95EAB51B1867B21D5CADD3E6 /* TextToken.swift */; };
+		E7B359EF461344ECBEE77F32 /* PointerTable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7C6E8E76A586592547C4974B /* PointerTable.swift */; };
+		EAACDDBF3591B8E4315C0676 /* NESHeader.swift in Sources */ = {isa = PBXBuildFile; fileRef = E7400E1E0A862FB498D4311D /* NESHeader.swift */; };
+		F5BAF8F3EA5039916B977556 /* ValidationListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6F8F88DDD518ED1EBE8166ED /* ValidationListView.swift */; };
+		F755DA86F362085BDA7EDEE2 /* ExtractionServiceTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 85DFD96FADE892678F08035E /* ExtractionServiceTests.swift */; };
+		F7A43F65B24BE13769524791 /* ReinsertionService.swift in Sources */ = {isa = PBXBuildFile; fileRef = C320EA424410975D403AFFE9 /* ReinsertionService.swift */; };
+		FA7B9CBDA2E65540C25851CD /* example-main-table.json in Resources */ = {isa = PBXBuildFile; fileRef = B4418A19234EE18AEC557186 /* example-main-table.json */; };
+		FDBAA59F65C64420C78C5F33 /* TableLoader.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07689D8D1A6745EB225F7DFA /* TableLoader.swift */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
-		37F1CF36B7778F6C83CF1805 /* PBXContainerItemProxy */ = {
+		21524110D33C14E32F2B87BC /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 0CBBAC3ED4A98391E12433E0 /* Project object */;
+			containerPortal = 428F4BC6B43097E63DB854FC /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 4CAB867C76FDE2F12A1D722C;
-			remoteInfo = NESTextCore;
-		};
-		55E84F09189F742F27A841D3 /* PBXContainerItemProxy */ = {
-			isa = PBXContainerItemProxy;
-			containerPortal = 0CBBAC3ED4A98391E12433E0 /* Project object */;
-			proxyType = 1;
-			remoteGlobalIDString = F86B99CCA828A0C3036ADA60;
+			remoteGlobalIDString = 494DF174217275A4374DA9CF;
 			remoteInfo = NESTextDefinitions;
 		};
-		64927A831EFA05AA7172AC45 /* PBXContainerItemProxy */ = {
+		367363A1B487927A59F49D31 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 0CBBAC3ED4A98391E12433E0 /* Project object */;
+			containerPortal = 428F4BC6B43097E63DB854FC /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 4CAB867C76FDE2F12A1D722C;
+			remoteGlobalIDString = 7D48F4A516B74F260F1487A6;
 			remoteInfo = NESTextCore;
 		};
-		EAB8F18C40F0E197EA7632CD /* PBXContainerItemProxy */ = {
+		3F4A878CE0ED629D1720E7FA /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
-			containerPortal = 0CBBAC3ED4A98391E12433E0 /* Project object */;
+			containerPortal = 428F4BC6B43097E63DB854FC /* Project object */;
 			proxyType = 1;
-			remoteGlobalIDString = 4CAB867C76FDE2F12A1D722C;
+			remoteGlobalIDString = 7D48F4A516B74F260F1487A6;
+			remoteInfo = NESTextCore;
+		};
+		7580627FC21DCDF0BB30A6F3 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 428F4BC6B43097E63DB854FC /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 7D48F4A516B74F260F1487A6;
 			remoteInfo = NESTextCore;
 		};
 /* End PBXContainerItemProxy section */
 
 /* Begin PBXCopyFilesBuildPhase section */
-		B367832B024A62322434C9ED /* Embed Frameworks */ = {
+		65757851AB8377FFD5E6BE3D /* Embed Frameworks */ = {
 			isa = PBXCopyFilesBuildPhase;
 			buildActionMask = 2147483647;
 			dstPath = "";
 			dstSubfolderSpec = 10;
 			files = (
-				090271ED9E59CC2E01156830 /* NESTextCore.framework in Embed Frameworks */,
-				12016EA294DC00AB51AC9A20 /* NESTextDefinitions.framework in Embed Frameworks */,
+				89224E532EFF9F6BEE7D5DEB /* NESTextCore.framework in Embed Frameworks */,
+				D55F84DB0F5739B4BB19EA54 /* NESTextDefinitions.framework in Embed Frameworks */,
 			);
 			name = "Embed Frameworks";
 			runOnlyForDeploymentPostprocessing = 0;
@@ -119,205 +125,217 @@
 /* End PBXCopyFilesBuildPhase section */
 
 /* Begin PBXFileReference section */
-		0382CD8D067109D1002734E7 /* MainWindowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MainWindowView.swift; path = Sources/NESTextApp/Views/MainWindowView.swift; sourceTree = "<group>"; };
-		0CD41CCE76569E911BF35518 /* ScriptListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptListView.swift; path = Sources/NESTextApp/Views/ScriptListView.swift; sourceTree = "<group>"; };
-		0D460FCAC9F2C67BA13A241A /* NESHeaderParserTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESHeaderParserTests.swift; path = Tests/NESTextCoreTests/NESHeaderParserTests.swift; sourceTree = "<group>"; };
-		0DC0EA7B9E688C29ABA593A1 /* NESHeader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESHeader.swift; path = Sources/NESTextCore/ROM/NESHeader.swift; sourceTree = "<group>"; };
-		1A20EFA06E3FD8EF6E64A4AD /* DefinitionService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DefinitionService.swift; path = Sources/NESTextDefinitions/DefinitionService.swift; sourceTree = "<group>"; };
-		2F44623056809C5CC2AF347F /* GameDefinition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GameDefinition.swift; path = Sources/NESTextCore/Definitions/GameDefinition.swift; sourceTree = "<group>"; };
-		342D9C5848CC2C790367B950 /* SidebarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SidebarView.swift; path = Sources/NESTextApp/Views/SidebarView.swift; sourceTree = "<group>"; };
-		3640EB02C826EAB496F19A34 /* ReinsertionServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReinsertionServiceTests.swift; path = Tests/NESTextCoreTests/ReinsertionServiceTests.swift; sourceTree = "<group>"; };
-		41E204063985DD9B9FD2708A /* ValidationListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ValidationListView.swift; path = Sources/NESTextApp/Views/ValidationListView.swift; sourceTree = "<group>"; };
-		4AECC0379BB626052D76ECFA /* ValidationIssue.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ValidationIssue.swift; path = Sources/NESTextCore/Validation/ValidationIssue.swift; sourceTree = "<group>"; };
-		4D15D0962EC52CE895FFFB9D /* NESHeaderParser.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESHeaderParser.swift; path = Sources/NESTextCore/ROM/NESHeaderParser.swift; sourceTree = "<group>"; };
-		590C28C46707B1FA607A4C36 /* AppCommands.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppCommands.swift; path = Sources/NESTextApp/App/AppCommands.swift; sourceTree = "<group>"; };
-		59B310832FF19880CBC3AC7B /* ExtractionServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExtractionServiceTests.swift; path = Tests/NESTextCoreTests/ExtractionServiceTests.swift; sourceTree = "<group>"; };
-		5DCA9E02FA8000708712FFB3 /* TestHelpers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TestHelpers.swift; path = Tests/NESTextCoreTests/TestHelpers.swift; sourceTree = "<group>"; };
-		6D5ADFFAC4A818C7E2FACBED /* IPSWriter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = IPSWriter.swift; path = Sources/NESTextCore/Patch/IPSWriter.swift; sourceTree = "<group>"; };
-		6EF0FF162D72431ECE1B1C74 /* ReinsertionReport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReinsertionReport.swift; path = Sources/NESTextCore/Reinsertion/ReinsertionReport.swift; sourceTree = "<group>"; };
-		7C259857AA037C90F673F6C1 /* NESTextApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NESTextApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
-		7E78ACA2B00D41F2B6E5762C /* ReinsertionStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReinsertionStrategy.swift; path = Sources/NESTextCore/Reinsertion/ReinsertionStrategy.swift; sourceTree = "<group>"; };
-		8266FDD893E8992C1E9E8392 /* ROMLoader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ROMLoader.swift; path = Sources/NESTextCore/ROM/ROMLoader.swift; sourceTree = "<group>"; };
-		8630B8106A1AB3367C3D65EB /* NESRom.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESRom.swift; path = Sources/NESTextCore/ROM/NESRom.swift; sourceTree = "<group>"; };
-		86E2619E81066990FF2B87ED /* InspectorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = InspectorView.swift; path = Sources/NESTextApp/Views/InspectorView.swift; sourceTree = "<group>"; };
-		8B858EBF82617CFB1D8CD563 /* game-example.json */ = {isa = PBXFileReference; includeInIndex = 1; name = "game-example.json"; path = "Sources/NESTextDefinitions/Resources/Definitions/game-example.json"; sourceTree = "<group>"; };
-		938217C145B4FFFFC9557AAB /* ValidationService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ValidationService.swift; path = Sources/NESTextCore/Validation/ValidationService.swift; sourceTree = "<group>"; };
-		9731E51A91A2610AA500C203 /* AddressTranslator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AddressTranslator.swift; path = Sources/NESTextCore/ROM/AddressTranslator.swift; sourceTree = "<group>"; };
-		9A9A7E16BB3742EE9E57E425 /* ScriptModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptModels.swift; path = Sources/NESTextCore/Extraction/ScriptModels.swift; sourceTree = "<group>"; };
-		9D821113D200116BED562252 /* ReinsertionService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReinsertionService.swift; path = Sources/NESTextCore/Reinsertion/ReinsertionService.swift; sourceTree = "<group>"; };
-		A1C1C8EEE4609E1DA62572AE /* ScriptProject.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptProject.swift; path = Sources/NESTextCore/Project/ScriptProject.swift; sourceTree = "<group>"; };
-		A33012F48B92A350FD28E90E /* TextCodec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextCodec.swift; path = Sources/NESTextCore/Text/TextCodec.swift; sourceTree = "<group>"; };
-		AB7247DFB2354DA33E1BDBEF /* PatchExportService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PatchExportService.swift; path = Sources/NESTextCore/Patch/PatchExportService.swift; sourceTree = "<group>"; };
-		AC6E02FC6A03715F91B0B845 /* sample_slice.bin */ = {isa = PBXFileReference; includeInIndex = 1; name = sample_slice.bin; path = Tests/NESTextCoreTests/Fixtures/sample_slice.bin; sourceTree = "<group>"; };
-		AFC5E0F5FEB35AB257BA763C /* TextToken.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextToken.swift; path = Sources/NESTextCore/Text/TextToken.swift; sourceTree = "<group>"; };
-		B2C066DE2F04A46A06CAE842 /* ROMDataAccess.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ROMDataAccess.swift; path = Sources/NESTextCore/ROM/ROMDataAccess.swift; sourceTree = "<group>"; };
-		B47E6C9E9D7D324714DE1300 /* NESTextDefinitions.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NESTextDefinitions.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		B589F3A4CBA233F46FCCFF23 /* index.json */ = {isa = PBXFileReference; includeInIndex = 1; name = index.json; path = Sources/NESTextDefinitions/Resources/Definitions/index.json; sourceTree = "<group>"; };
-		B71F2F310AB48B7D6D372F47 /* TextRegion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextRegion.swift; path = Sources/NESTextCore/Extraction/TextRegion.swift; sourceTree = "<group>"; };
-		B7419AD134C22F35215C0BED /* EntryEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EntryEditorView.swift; path = Sources/NESTextApp/Views/EntryEditorView.swift; sourceTree = "<group>"; };
-		BB2F6226A0209EF5D5A09E16 /* NESTextCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NESTextCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
-		BF61D5B6E0FE8E1A3936B9AF /* NESTextError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESTextError.swift; path = Sources/NESTextCore/Shared/NESTextError.swift; sourceTree = "<group>"; };
-		C0352CB5615F4C9AD1E31568 /* ExtractionService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExtractionService.swift; path = Sources/NESTextCore/Extraction/ExtractionService.swift; sourceTree = "<group>"; };
-		C0A9B8B81E198373143836AA /* example-main-table.json */ = {isa = PBXFileReference; includeInIndex = 1; name = "example-main-table.json"; path = "Sources/NESTextDefinitions/Resources/Tables/example-main-table.json"; sourceTree = "<group>"; };
-		C3A9232F1A48A25E2659F035 /* ROMInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ROMInfo.swift; path = Sources/NESTextCore/ROM/ROMInfo.swift; sourceTree = "<group>"; };
-		C72E42C908101D4B9203A9DE /* DefaultTextCodec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DefaultTextCodec.swift; path = Sources/NESTextCore/Text/DefaultTextCodec.swift; sourceTree = "<group>"; };
-		CA257CECE45DBB47A1E0221D /* ScriptProjectDocument.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptProjectDocument.swift; path = Sources/NESTextApp/Documents/ScriptProjectDocument.swift; sourceTree = "<group>"; };
-		CF1574DEC88C5080CB7F1503 /* TextTable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextTable.swift; path = Sources/NESTextCore/Text/TextTable.swift; sourceTree = "<group>"; };
-		D39FDA1151400526E5BF062F /* BPSWriter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BPSWriter.swift; path = Sources/NESTextCore/Patch/BPSWriter.swift; sourceTree = "<group>"; };
-		D51325226D395B5800A42101 /* TableLoader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TableLoader.swift; path = Sources/NESTextCore/Text/TableLoader.swift; sourceTree = "<group>"; };
-		D54F0FA7A7112C2E7F5699DC /* EscapeTextSyntax.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EscapeTextSyntax.swift; path = Sources/NESTextCore/Text/EscapeTextSyntax.swift; sourceTree = "<group>"; };
-		E17E948D3BC2D9DFFA9C1730 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
-		E1FA553B968338129CD1A44F /* ScriptBrowserViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptBrowserViewModel.swift; path = Sources/NESTextApp/ViewModels/ScriptBrowserViewModel.swift; sourceTree = "<group>"; };
-		E248220DC9FC65FAAFB846BC /* NESTextApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESTextApp.swift; path = Sources/NESTextApp/App/NESTextApp.swift; sourceTree = "<group>"; };
-		E6F317570B398ACEBC78A0A2 /* NESTextCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NESTextCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
-		E8C84BF2D7CDFAA869A1A9BF /* ApplicationServices.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ApplicationServices.swift; path = Sources/NESTextApp/Services/ApplicationServices.swift; sourceTree = "<group>"; };
-		ED05A3929C47D01C3244CA35 /* ROMFingerprinting.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ROMFingerprinting.swift; path = Sources/NESTextCore/ROM/ROMFingerprinting.swift; sourceTree = "<group>"; };
-		F29603E45B27CC382E0104C7 /* PointerTable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PointerTable.swift; path = Sources/NESTextCore/Extraction/PointerTable.swift; sourceTree = "<group>"; };
-		F377E513A6E51D86C94FB119 /* ProjectController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProjectController.swift; path = Sources/NESTextApp/ViewModels/ProjectController.swift; sourceTree = "<group>"; };
-		F476699D0A35EDE94290A00B /* DefaultTextCodecTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DefaultTextCodecTests.swift; path = Tests/NESTextCoreTests/DefaultTextCodecTests.swift; sourceTree = "<group>"; };
-		F6198710FF0E712DEC6123DC /* Mapper0AddressTranslator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Mapper0AddressTranslator.swift; path = Sources/NESTextCore/ROM/Mapper0AddressTranslator.swift; sourceTree = "<group>"; };
-		F92EBB40DF73ED9F4DEAF6FE /* EntryEditorViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EntryEditorViewModel.swift; path = Sources/NESTextApp/ViewModels/EntryEditorViewModel.swift; sourceTree = "<group>"; };
+		04B98F99BDCA79E46C8B376E /* TestHelpers.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TestHelpers.swift; path = Tests/NESTextCoreTests/TestHelpers.swift; sourceTree = "<group>"; };
+		07689D8D1A6745EB225F7DFA /* TableLoader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TableLoader.swift; path = Sources/NESTextCore/Text/TableLoader.swift; sourceTree = "<group>"; };
+		0C1C551B52C2BDA555B538FA /* ScriptBrowserViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptBrowserViewModel.swift; path = Sources/NESTextApp/ViewModels/ScriptBrowserViewModel.swift; sourceTree = "<group>"; };
+		0D7494824118C673BF799777 /* EntryEditorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EntryEditorView.swift; path = Sources/NESTextApp/Views/EntryEditorView.swift; sourceTree = "<group>"; };
+		0E9AEBDC018CDF9BD9BE02A2 /* TextRegion.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextRegion.swift; path = Sources/NESTextCore/Extraction/TextRegion.swift; sourceTree = "<group>"; };
+		18093D684605E4D0951326E8 /* NESTextApp.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESTextApp.swift; path = Sources/NESTextApp/App/NESTextApp.swift; sourceTree = "<group>"; };
+		1EFB39A5618145B0E0F6F310 /* ProjectController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ProjectController.swift; path = Sources/NESTextApp/ViewModels/ProjectController.swift; sourceTree = "<group>"; };
+		1F06AAF62047E107B0645A08 /* DefaultTextCodec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DefaultTextCodec.swift; path = Sources/NESTextCore/Text/DefaultTextCodec.swift; sourceTree = "<group>"; };
+		1FF5231D762C960C03A6537D /* ExtractionService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExtractionService.swift; path = Sources/NESTextCore/Extraction/ExtractionService.swift; sourceTree = "<group>"; };
+		200848D647A338EA3DF37681 /* sample_slice.bin */ = {isa = PBXFileReference; includeInIndex = 1; name = sample_slice.bin; path = Tests/NESTextCoreTests/Fixtures/sample_slice.bin; sourceTree = "<group>"; };
+		22770574E6668F3B7B7635C1 /* ValidationService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ValidationService.swift; path = Sources/NESTextCore/Validation/ValidationService.swift; sourceTree = "<group>"; };
+		25F089BB6F559A7B8AAD505C /* ROMInfo.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ROMInfo.swift; path = Sources/NESTextCore/ROM/ROMInfo.swift; sourceTree = "<group>"; };
+		29959E93C471BCB553D63EB5 /* ValidationIssue.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ValidationIssue.swift; path = Sources/NESTextCore/Validation/ValidationIssue.swift; sourceTree = "<group>"; };
+		32D9918AB22D7F40A2B87C2B /* index.json */ = {isa = PBXFileReference; includeInIndex = 1; name = index.json; path = Sources/NESTextDefinitions/Resources/Definitions/index.json; sourceTree = "<group>"; };
+		3454C2BBFC2696373F9044CE /* NESTextDefinitions.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NESTextDefinitions.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		3515510D51D0F5EFB50C7F8E /* NESTextCore.framework */ = {isa = PBXFileReference; explicitFileType = wrapper.framework; includeInIndex = 0; path = NESTextCore.framework; sourceTree = BUILT_PRODUCTS_DIR; };
+		36FB92429AF74FF06A3F9677 /* DefaultTextCodecTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DefaultTextCodecTests.swift; path = Tests/NESTextCoreTests/DefaultTextCodecTests.swift; sourceTree = "<group>"; };
+		3CA89538EF025287D943B19B /* NESTextCoreTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = NESTextCoreTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		41EF2B2F42581ABD8C712E6D /* game-example.json */ = {isa = PBXFileReference; includeInIndex = 1; name = "game-example.json"; path = "Sources/NESTextDefinitions/Resources/Definitions/game-example.json"; sourceTree = "<group>"; };
+		4CFD248061C84F8CF5C4D208 /* ScriptProject.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptProject.swift; path = Sources/NESTextCore/Project/ScriptProject.swift; sourceTree = "<group>"; };
+		5728F9AB953ABEF780BC444C /* ReinsertionServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReinsertionServiceTests.swift; path = Tests/NESTextCoreTests/ReinsertionServiceTests.swift; sourceTree = "<group>"; };
+		5944E79EE1570803279375C8 /* NESRom.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESRom.swift; path = Sources/NESTextCore/ROM/NESRom.swift; sourceTree = "<group>"; };
+		5E8DF1481DBD35725971A529 /* TextTable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextTable.swift; path = Sources/NESTextCore/Text/TextTable.swift; sourceTree = "<group>"; };
+		6125900C9F40587A61693AA2 /* Mapper1AddressTranslator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Mapper1AddressTranslator.swift; path = Sources/NESTextCore/ROM/Mapper1AddressTranslator.swift; sourceTree = "<group>"; };
+		6184F54E76EA52B22CD06ED9 /* NESTextError.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESTextError.swift; path = Sources/NESTextCore/Shared/NESTextError.swift; sourceTree = "<group>"; };
+		61E6548BAD523F1C82204F1C /* zelda-npc-table.json */ = {isa = PBXFileReference; includeInIndex = 1; name = "zelda-npc-table.json"; path = "Sources/NESTextDefinitions/Resources/Tables/zelda-npc-table.json"; sourceTree = "<group>"; };
+		63E5E9C95B544EAAF0739290 /* AddressTranslator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AddressTranslator.swift; path = Sources/NESTextCore/ROM/AddressTranslator.swift; sourceTree = "<group>"; };
+		64F029A97A2C274878BE2DC0 /* zelda-eu-npc.json */ = {isa = PBXFileReference; includeInIndex = 1; name = "zelda-eu-npc.json"; path = "Sources/NESTextDefinitions/Resources/Definitions/zelda-eu-npc.json"; sourceTree = "<group>"; };
+		680BFC3E0E9960AB84906396 /* IPSWriter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = IPSWriter.swift; path = Sources/NESTextCore/Patch/IPSWriter.swift; sourceTree = "<group>"; };
+		69082FBBF690F9460D931AEA /* Mapper0AddressTranslator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Mapper0AddressTranslator.swift; path = Sources/NESTextCore/ROM/Mapper0AddressTranslator.swift; sourceTree = "<group>"; };
+		69BE5CF302A0358AE3403A14 /* ScriptProjectDocument.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptProjectDocument.swift; path = Sources/NESTextApp/Documents/ScriptProjectDocument.swift; sourceTree = "<group>"; };
+		6D276EDBDBB82EC0609EA0F9 /* ScriptModels.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptModels.swift; path = Sources/NESTextCore/Extraction/ScriptModels.swift; sourceTree = "<group>"; };
+		6F8F88DDD518ED1EBE8166ED /* ValidationListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ValidationListView.swift; path = Sources/NESTextApp/Views/ValidationListView.swift; sourceTree = "<group>"; };
+		776347B58EDC976F74A88DA2 /* MainWindowView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = MainWindowView.swift; path = Sources/NESTextApp/Views/MainWindowView.swift; sourceTree = "<group>"; };
+		790A73A89D2B2CA35DDE8895 /* ReinsertionPreflightView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReinsertionPreflightView.swift; path = Sources/NESTextApp/Views/ReinsertionPreflightView.swift; sourceTree = "<group>"; };
+		7AFD12FA64A7580C2256AD5B /* InspectorView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = InspectorView.swift; path = Sources/NESTextApp/Views/InspectorView.swift; sourceTree = "<group>"; };
+		7C6E8E76A586592547C4974B /* PointerTable.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PointerTable.swift; path = Sources/NESTextCore/Extraction/PointerTable.swift; sourceTree = "<group>"; };
+		817B10AF969A4E58193CDA49 /* PatchExportService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = PatchExportService.swift; path = Sources/NESTextCore/Patch/PatchExportService.swift; sourceTree = "<group>"; };
+		85A9FA9C761C1D5AF348D1F9 /* Cocoa.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Cocoa.framework; path = Platforms/MacOSX.platform/Developer/SDKs/MacOSX15.0.sdk/System/Library/Frameworks/Cocoa.framework; sourceTree = DEVELOPER_DIR; };
+		85DFD96FADE892678F08035E /* ExtractionServiceTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ExtractionServiceTests.swift; path = Tests/NESTextCoreTests/ExtractionServiceTests.swift; sourceTree = "<group>"; };
+		8789E9ACBF06A77A08E9F813 /* SidebarView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = SidebarView.swift; path = Sources/NESTextApp/Views/SidebarView.swift; sourceTree = "<group>"; };
+		8931CB1E2441D48F48E55EAD /* EntryEditorViewModel.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EntryEditorViewModel.swift; path = Sources/NESTextApp/ViewModels/EntryEditorViewModel.swift; sourceTree = "<group>"; };
+		8E5792CFAC0B641226916BE6 /* AppCommands.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = AppCommands.swift; path = Sources/NESTextApp/App/AppCommands.swift; sourceTree = "<group>"; };
+		95EAB51B1867B21D5CADD3E6 /* TextToken.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextToken.swift; path = Sources/NESTextCore/Text/TextToken.swift; sourceTree = "<group>"; };
+		9BB73A75E47A56C827585A1F /* EscapeTextSyntax.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = EscapeTextSyntax.swift; path = Sources/NESTextCore/Text/EscapeTextSyntax.swift; sourceTree = "<group>"; };
+		9ED2F739BE0661ACBCC8DC4C /* ApplicationServices.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ApplicationServices.swift; path = Sources/NESTextApp/Services/ApplicationServices.swift; sourceTree = "<group>"; };
+		A51DB0B5F6D3D76687201113 /* BPSWriter.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = BPSWriter.swift; path = Sources/NESTextCore/Patch/BPSWriter.swift; sourceTree = "<group>"; };
+		A8811A437FA7513054EF28DC /* NESHeaderParser.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESHeaderParser.swift; path = Sources/NESTextCore/ROM/NESHeaderParser.swift; sourceTree = "<group>"; };
+		AEAED4C39DB2CF038A048CB5 /* Mapper1AddressTranslatorTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = Mapper1AddressTranslatorTests.swift; path = Tests/NESTextCoreTests/Mapper1AddressTranslatorTests.swift; sourceTree = "<group>"; };
+		AF180D42D2226D08914462EC /* ReinsertionStrategy.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReinsertionStrategy.swift; path = Sources/NESTextCore/Reinsertion/ReinsertionStrategy.swift; sourceTree = "<group>"; };
+		B4418A19234EE18AEC557186 /* example-main-table.json */ = {isa = PBXFileReference; includeInIndex = 1; name = "example-main-table.json"; path = "Sources/NESTextDefinitions/Resources/Tables/example-main-table.json"; sourceTree = "<group>"; };
+		B8DFD156EBDA39B65076E3F8 /* ROMLoader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ROMLoader.swift; path = Sources/NESTextCore/ROM/ROMLoader.swift; sourceTree = "<group>"; };
+		BEA481CE9EF8F116D8FC7552 /* ROMDataAccess.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ROMDataAccess.swift; path = Sources/NESTextCore/ROM/ROMDataAccess.swift; sourceTree = "<group>"; };
+		C2163FC633F42051060BCA58 /* GameDefinition.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = GameDefinition.swift; path = Sources/NESTextCore/Definitions/GameDefinition.swift; sourceTree = "<group>"; };
+		C304B59FED1137EB116582F7 /* NESTextApp.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NESTextApp.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		C320EA424410975D403AFFE9 /* ReinsertionService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReinsertionService.swift; path = Sources/NESTextCore/Reinsertion/ReinsertionService.swift; sourceTree = "<group>"; };
+		D4A620A9F7661B1DAA437C08 /* ScriptTransferService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptTransferService.swift; path = Sources/NESTextApp/Services/ScriptTransferService.swift; sourceTree = "<group>"; };
+		D4E866D01F24BFEE8A9A3D6E /* ROMFingerprinting.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ROMFingerprinting.swift; path = Sources/NESTextCore/ROM/ROMFingerprinting.swift; sourceTree = "<group>"; };
+		E29F1AEF9B41BD49EAC07624 /* ReinsertionReport.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ReinsertionReport.swift; path = Sources/NESTextCore/Reinsertion/ReinsertionReport.swift; sourceTree = "<group>"; };
+		E7400E1E0A862FB498D4311D /* NESHeader.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESHeader.swift; path = Sources/NESTextCore/ROM/NESHeader.swift; sourceTree = "<group>"; };
+		E88917F9A51592529DB32C74 /* TextCodec.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = TextCodec.swift; path = Sources/NESTextCore/Text/TextCodec.swift; sourceTree = "<group>"; };
+		EAB7F14697FBE2C81E58012D /* ScriptListView.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = ScriptListView.swift; path = Sources/NESTextApp/Views/ScriptListView.swift; sourceTree = "<group>"; };
+		EFA1F35E7DE1ED319B5812DC /* DefinitionService.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = DefinitionService.swift; path = Sources/NESTextDefinitions/DefinitionService.swift; sourceTree = "<group>"; };
+		FB775B16C362CC935D37B9F0 /* NESHeaderParserTests.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; name = NESHeaderParserTests.swift; path = Tests/NESTextCoreTests/NESHeaderParserTests.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
-		29BB885C41FC2C72F47FC5DA /* Frameworks */ = {
+		095FD806E2CDA777DF5B1FD8 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9C3DFAF9C651314F52DCE3D6 /* Cocoa.framework in Frameworks */,
-				234B2F938C2BB0020F918D85 /* NESTextCore.framework in Frameworks */,
+				5B8DE5672F4A40946DA1BD0B /* Cocoa.framework in Frameworks */,
+				90FCF6EEA1E1819C978984A3 /* NESTextCore.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		78DE5937AF7B79521CD789FC /* Frameworks */ = {
+		0A72E4CB8618ADCA12A811EB /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				363AB9F8FAC968C9118CA5F4 /* Cocoa.framework in Frameworks */,
+				124EE86DE094A43013EF3DE2 /* Cocoa.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		D97ABE2A402918B56AE5CCD6 /* Frameworks */ = {
+		E58EDAFAAA97FDBB946DD539 /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				AC7570A2187ED6A018434067 /* Cocoa.framework in Frameworks */,
-				0291C3EECD8455F2214612FD /* NESTextCore.framework in Frameworks */,
+				6708623602B3A05DF0E642BB /* Cocoa.framework in Frameworks */,
+				DCD817CFA44C1FDCB55CEF13 /* NESTextCore.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F7BEE403D7B7088DC798BB01 /* Frameworks */ = {
+		ED180B964216697403ABFBFB /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				D525E5A9C5FBD3C3E67D3ACC /* Cocoa.framework in Frameworks */,
-				B745EDCA42FEE9B5155AD322 /* NESTextCore.framework in Frameworks */,
-				8D258B308F3B9F1337826636 /* NESTextDefinitions.framework in Frameworks */,
+				AACB89F12ED28C57F00AAE65 /* Cocoa.framework in Frameworks */,
+				0226EC97846CEDF65D63DB64 /* NESTextCore.framework in Frameworks */,
+				578B50CD70A3F72CA403D33F /* NESTextDefinitions.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXFrameworksBuildPhase section */
 
 /* Begin PBXGroup section */
-		2A94120C0A2527942F5A0353 /* OS X */ = {
+		1949E43EA0B140F97233EE67 = {
 			isa = PBXGroup;
 			children = (
-				E17E948D3BC2D9DFFA9C1730 /* Cocoa.framework */,
+				DA9BDD53C3958BB7038780CE /* Products */,
+				8723A306CE2004703FCC121C /* Frameworks */,
+				C2163FC633F42051060BCA58 /* GameDefinition.swift */,
+				1FF5231D762C960C03A6537D /* ExtractionService.swift */,
+				7C6E8E76A586592547C4974B /* PointerTable.swift */,
+				6D276EDBDBB82EC0609EA0F9 /* ScriptModels.swift */,
+				0E9AEBDC018CDF9BD9BE02A2 /* TextRegion.swift */,
+				A51DB0B5F6D3D76687201113 /* BPSWriter.swift */,
+				680BFC3E0E9960AB84906396 /* IPSWriter.swift */,
+				817B10AF969A4E58193CDA49 /* PatchExportService.swift */,
+				4CFD248061C84F8CF5C4D208 /* ScriptProject.swift */,
+				63E5E9C95B544EAAF0739290 /* AddressTranslator.swift */,
+				69082FBBF690F9460D931AEA /* Mapper0AddressTranslator.swift */,
+				6125900C9F40587A61693AA2 /* Mapper1AddressTranslator.swift */,
+				E7400E1E0A862FB498D4311D /* NESHeader.swift */,
+				A8811A437FA7513054EF28DC /* NESHeaderParser.swift */,
+				5944E79EE1570803279375C8 /* NESRom.swift */,
+				BEA481CE9EF8F116D8FC7552 /* ROMDataAccess.swift */,
+				D4E866D01F24BFEE8A9A3D6E /* ROMFingerprinting.swift */,
+				25F089BB6F559A7B8AAD505C /* ROMInfo.swift */,
+				B8DFD156EBDA39B65076E3F8 /* ROMLoader.swift */,
+				E29F1AEF9B41BD49EAC07624 /* ReinsertionReport.swift */,
+				C320EA424410975D403AFFE9 /* ReinsertionService.swift */,
+				AF180D42D2226D08914462EC /* ReinsertionStrategy.swift */,
+				6184F54E76EA52B22CD06ED9 /* NESTextError.swift */,
+				1F06AAF62047E107B0645A08 /* DefaultTextCodec.swift */,
+				9BB73A75E47A56C827585A1F /* EscapeTextSyntax.swift */,
+				07689D8D1A6745EB225F7DFA /* TableLoader.swift */,
+				E88917F9A51592529DB32C74 /* TextCodec.swift */,
+				5E8DF1481DBD35725971A529 /* TextTable.swift */,
+				95EAB51B1867B21D5CADD3E6 /* TextToken.swift */,
+				29959E93C471BCB553D63EB5 /* ValidationIssue.swift */,
+				22770574E6668F3B7B7635C1 /* ValidationService.swift */,
+				EFA1F35E7DE1ED319B5812DC /* DefinitionService.swift */,
+				8E5792CFAC0B641226916BE6 /* AppCommands.swift */,
+				18093D684605E4D0951326E8 /* NESTextApp.swift */,
+				69BE5CF302A0358AE3403A14 /* ScriptProjectDocument.swift */,
+				9ED2F739BE0661ACBCC8DC4C /* ApplicationServices.swift */,
+				D4A620A9F7661B1DAA437C08 /* ScriptTransferService.swift */,
+				8931CB1E2441D48F48E55EAD /* EntryEditorViewModel.swift */,
+				1EFB39A5618145B0E0F6F310 /* ProjectController.swift */,
+				0C1C551B52C2BDA555B538FA /* ScriptBrowserViewModel.swift */,
+				0D7494824118C673BF799777 /* EntryEditorView.swift */,
+				7AFD12FA64A7580C2256AD5B /* InspectorView.swift */,
+				776347B58EDC976F74A88DA2 /* MainWindowView.swift */,
+				790A73A89D2B2CA35DDE8895 /* ReinsertionPreflightView.swift */,
+				EAB7F14697FBE2C81E58012D /* ScriptListView.swift */,
+				8789E9ACBF06A77A08E9F813 /* SidebarView.swift */,
+				6F8F88DDD518ED1EBE8166ED /* ValidationListView.swift */,
+				36FB92429AF74FF06A3F9677 /* DefaultTextCodecTests.swift */,
+				85DFD96FADE892678F08035E /* ExtractionServiceTests.swift */,
+				AEAED4C39DB2CF038A048CB5 /* Mapper1AddressTranslatorTests.swift */,
+				FB775B16C362CC935D37B9F0 /* NESHeaderParserTests.swift */,
+				5728F9AB953ABEF780BC444C /* ReinsertionServiceTests.swift */,
+				04B98F99BDCA79E46C8B376E /* TestHelpers.swift */,
+				41EF2B2F42581ABD8C712E6D /* game-example.json */,
+				32D9918AB22D7F40A2B87C2B /* index.json */,
+				64F029A97A2C274878BE2DC0 /* zelda-eu-npc.json */,
+				B4418A19234EE18AEC557186 /* example-main-table.json */,
+				61E6548BAD523F1C82204F1C /* zelda-npc-table.json */,
+				200848D647A338EA3DF37681 /* sample_slice.bin */,
 			);
-			name = "OS X";
 			sourceTree = "<group>";
 		};
-		8BF1FE21CA181C81DBDFEE3D /* Products */ = {
+		8723A306CE2004703FCC121C /* Frameworks */ = {
 			isa = PBXGroup;
 			children = (
-				BB2F6226A0209EF5D5A09E16 /* NESTextCore.framework */,
-				B47E6C9E9D7D324714DE1300 /* NESTextDefinitions.framework */,
-				7C259857AA037C90F673F6C1 /* NESTextApp.app */,
-				E6F317570B398ACEBC78A0A2 /* NESTextCoreTests.xctest */,
-			);
-			name = Products;
-			sourceTree = "<group>";
-		};
-		B0AB73884C7491924BE11AAF /* Frameworks */ = {
-			isa = PBXGroup;
-			children = (
-				2A94120C0A2527942F5A0353 /* OS X */,
+				9820931DF06ABDCDE45295C0 /* OS X */,
 			);
 			name = Frameworks;
 			sourceTree = "<group>";
 		};
-		DAB00C1DD36FEAD6AAE4DCAE = {
+		9820931DF06ABDCDE45295C0 /* OS X */ = {
 			isa = PBXGroup;
 			children = (
-				8BF1FE21CA181C81DBDFEE3D /* Products */,
-				B0AB73884C7491924BE11AAF /* Frameworks */,
-				2F44623056809C5CC2AF347F /* GameDefinition.swift */,
-				C0352CB5615F4C9AD1E31568 /* ExtractionService.swift */,
-				F29603E45B27CC382E0104C7 /* PointerTable.swift */,
-				9A9A7E16BB3742EE9E57E425 /* ScriptModels.swift */,
-				B71F2F310AB48B7D6D372F47 /* TextRegion.swift */,
-				D39FDA1151400526E5BF062F /* BPSWriter.swift */,
-				6D5ADFFAC4A818C7E2FACBED /* IPSWriter.swift */,
-				AB7247DFB2354DA33E1BDBEF /* PatchExportService.swift */,
-				A1C1C8EEE4609E1DA62572AE /* ScriptProject.swift */,
-				9731E51A91A2610AA500C203 /* AddressTranslator.swift */,
-				F6198710FF0E712DEC6123DC /* Mapper0AddressTranslator.swift */,
-				0DC0EA7B9E688C29ABA593A1 /* NESHeader.swift */,
-				4D15D0962EC52CE895FFFB9D /* NESHeaderParser.swift */,
-				8630B8106A1AB3367C3D65EB /* NESRom.swift */,
-				B2C066DE2F04A46A06CAE842 /* ROMDataAccess.swift */,
-				ED05A3929C47D01C3244CA35 /* ROMFingerprinting.swift */,
-				C3A9232F1A48A25E2659F035 /* ROMInfo.swift */,
-				8266FDD893E8992C1E9E8392 /* ROMLoader.swift */,
-				6EF0FF162D72431ECE1B1C74 /* ReinsertionReport.swift */,
-				9D821113D200116BED562252 /* ReinsertionService.swift */,
-				7E78ACA2B00D41F2B6E5762C /* ReinsertionStrategy.swift */,
-				BF61D5B6E0FE8E1A3936B9AF /* NESTextError.swift */,
-				C72E42C908101D4B9203A9DE /* DefaultTextCodec.swift */,
-				D54F0FA7A7112C2E7F5699DC /* EscapeTextSyntax.swift */,
-				D51325226D395B5800A42101 /* TableLoader.swift */,
-				A33012F48B92A350FD28E90E /* TextCodec.swift */,
-				CF1574DEC88C5080CB7F1503 /* TextTable.swift */,
-				AFC5E0F5FEB35AB257BA763C /* TextToken.swift */,
-				4AECC0379BB626052D76ECFA /* ValidationIssue.swift */,
-				938217C145B4FFFFC9557AAB /* ValidationService.swift */,
-				1A20EFA06E3FD8EF6E64A4AD /* DefinitionService.swift */,
-				590C28C46707B1FA607A4C36 /* AppCommands.swift */,
-				E248220DC9FC65FAAFB846BC /* NESTextApp.swift */,
-				CA257CECE45DBB47A1E0221D /* ScriptProjectDocument.swift */,
-				E8C84BF2D7CDFAA869A1A9BF /* ApplicationServices.swift */,
-				F92EBB40DF73ED9F4DEAF6FE /* EntryEditorViewModel.swift */,
-				F377E513A6E51D86C94FB119 /* ProjectController.swift */,
-				E1FA553B968338129CD1A44F /* ScriptBrowserViewModel.swift */,
-				B7419AD134C22F35215C0BED /* EntryEditorView.swift */,
-				86E2619E81066990FF2B87ED /* InspectorView.swift */,
-				0382CD8D067109D1002734E7 /* MainWindowView.swift */,
-				0CD41CCE76569E911BF35518 /* ScriptListView.swift */,
-				342D9C5848CC2C790367B950 /* SidebarView.swift */,
-				41E204063985DD9B9FD2708A /* ValidationListView.swift */,
-				F476699D0A35EDE94290A00B /* DefaultTextCodecTests.swift */,
-				59B310832FF19880CBC3AC7B /* ExtractionServiceTests.swift */,
-				0D460FCAC9F2C67BA13A241A /* NESHeaderParserTests.swift */,
-				3640EB02C826EAB496F19A34 /* ReinsertionServiceTests.swift */,
-				5DCA9E02FA8000708712FFB3 /* TestHelpers.swift */,
-				8B858EBF82617CFB1D8CD563 /* game-example.json */,
-				B589F3A4CBA233F46FCCFF23 /* index.json */,
-				C0A9B8B81E198373143836AA /* example-main-table.json */,
-				AC6E02FC6A03715F91B0B845 /* sample_slice.bin */,
+				85A9FA9C761C1D5AF348D1F9 /* Cocoa.framework */,
 			);
+			name = "OS X";
+			sourceTree = "<group>";
+		};
+		DA9BDD53C3958BB7038780CE /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				3515510D51D0F5EFB50C7F8E /* NESTextCore.framework */,
+				3454C2BBFC2696373F9044CE /* NESTextDefinitions.framework */,
+				C304B59FED1137EB116582F7 /* NESTextApp.app */,
+				3CA89538EF025287D943B19B /* NESTextCoreTests.xctest */,
+			);
+			name = Products;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
 
 /* Begin PBXHeadersBuildPhase section */
-		CEA0BB2F85061CD239A6D8BD /* Headers */ = {
+		B59F17380E1CEE760B24ACF0 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		FA06DB27C8AF5E8132999DD3 /* Headers */ = {
+		F67F80807106E5B1ABAA78D6 /* Headers */ = {
 			isa = PBXHeadersBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -327,32 +345,51 @@
 /* End PBXHeadersBuildPhase section */
 
 /* Begin PBXNativeTarget section */
-		3047116F0D83013287522B53 /* NESTextCoreTests */ = {
+		494DF174217275A4374DA9CF /* NESTextDefinitions */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 22244A16B28019FC63A4CC85 /* Build configuration list for PBXNativeTarget "NESTextCoreTests" */;
+			buildConfigurationList = 5C9C1C4DA6787BED00EB6C03 /* Build configuration list for PBXNativeTarget "NESTextDefinitions" */;
 			buildPhases = (
-				3D622FFEBC67FF4FC34E6BD5 /* Sources */,
-				D97ABE2A402918B56AE5CCD6 /* Frameworks */,
-				5003144704F3B330AF9E6B5B /* Resources */,
+				B59F17380E1CEE760B24ACF0 /* Headers */,
+				59AC5F657EFC3120693F71A7 /* Sources */,
+				095FD806E2CDA777DF5B1FD8 /* Frameworks */,
+				DCBB0DE67770CB02A153D69D /* Resources */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				BF623E2723DBD361A91B35B8 /* PBXTargetDependency */,
+				FC74BF4EED6056F11BF9201D /* PBXTargetDependency */,
+			);
+			name = NESTextDefinitions;
+			productName = NESTextDefinitions;
+			productReference = 3454C2BBFC2696373F9044CE /* NESTextDefinitions.framework */;
+			productType = "com.apple.product-type.framework";
+		};
+		66C2EC4A3A649AB2F522536C /* NESTextCoreTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = F4AE3E4D6B0B1C7033684921 /* Build configuration list for PBXNativeTarget "NESTextCoreTests" */;
+			buildPhases = (
+				E9DCF7DC8C58EEF918768A24 /* Sources */,
+				E58EDAFAAA97FDBB946DD539 /* Frameworks */,
+				14ECA80F4AC3A7C9DFE498D1 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EBC8B1B77CD516D694048305 /* PBXTargetDependency */,
 			);
 			name = NESTextCoreTests;
 			productName = NESTextCoreTests;
-			productReference = E6F317570B398ACEBC78A0A2 /* NESTextCoreTests.xctest */;
+			productReference = 3CA89538EF025287D943B19B /* NESTextCoreTests.xctest */;
 			productType = "com.apple.product-type.bundle.unit-test";
 		};
-		4CAB867C76FDE2F12A1D722C /* NESTextCore */ = {
+		7D48F4A516B74F260F1487A6 /* NESTextCore */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = 8C5F813857FE29051A266579 /* Build configuration list for PBXNativeTarget "NESTextCore" */;
+			buildConfigurationList = 17CCBF37AED087D817377DD6 /* Build configuration list for PBXNativeTarget "NESTextCore" */;
 			buildPhases = (
-				FA06DB27C8AF5E8132999DD3 /* Headers */,
-				43E67739D8592B4126E9E734 /* Sources */,
-				78DE5937AF7B79521CD789FC /* Frameworks */,
-				F3A8B626D43D3229DE8D7781 /* Resources */,
+				F67F80807106E5B1ABAA78D6 /* Headers */,
+				24F836378FB5FD71F87D639B /* Sources */,
+				0A72E4CB8618ADCA12A811EB /* Frameworks */,
+				01EABE29D13EBC4E711F7812 /* Resources */,
 			);
 			buildRules = (
 			);
@@ -360,58 +397,39 @@
 			);
 			name = NESTextCore;
 			productName = NESTextCore;
-			productReference = BB2F6226A0209EF5D5A09E16 /* NESTextCore.framework */;
+			productReference = 3515510D51D0F5EFB50C7F8E /* NESTextCore.framework */;
 			productType = "com.apple.product-type.framework";
 		};
-		82CEF85A9FE0CCC57F9BD406 /* NESTextApp */ = {
+		85F677867D02F4696D09249C /* NESTextApp */ = {
 			isa = PBXNativeTarget;
-			buildConfigurationList = F39076557FC97451671F889E /* Build configuration list for PBXNativeTarget "NESTextApp" */;
+			buildConfigurationList = 7422172ECCEC706ABA7BC664 /* Build configuration list for PBXNativeTarget "NESTextApp" */;
 			buildPhases = (
-				90A7FB3D474E81D51027E5F3 /* Sources */,
-				F7BEE403D7B7088DC798BB01 /* Frameworks */,
-				3C777CB8A6D43780AACB869D /* Resources */,
-				B367832B024A62322434C9ED /* Embed Frameworks */,
+				1EF5F5E2AE53958A558FA69C /* Sources */,
+				ED180B964216697403ABFBFB /* Frameworks */,
+				EFF66DFBAFA4ACF712279C8B /* Resources */,
+				65757851AB8377FFD5E6BE3D /* Embed Frameworks */,
 			);
 			buildRules = (
 			);
 			dependencies = (
-				8E305583044299FA1AF32479 /* PBXTargetDependency */,
-				74740DB964D41AA3E3E25BAD /* PBXTargetDependency */,
+				E0D5E8EDE56DC1033A62A611 /* PBXTargetDependency */,
+				DFBABF7AAC604751178FD662 /* PBXTargetDependency */,
 			);
 			name = NESTextApp;
 			productName = NESTextApp;
-			productReference = 7C259857AA037C90F673F6C1 /* NESTextApp.app */;
+			productReference = C304B59FED1137EB116582F7 /* NESTextApp.app */;
 			productType = "com.apple.product-type.application";
-		};
-		F86B99CCA828A0C3036ADA60 /* NESTextDefinitions */ = {
-			isa = PBXNativeTarget;
-			buildConfigurationList = E572E730A014A57AC2C07EA5 /* Build configuration list for PBXNativeTarget "NESTextDefinitions" */;
-			buildPhases = (
-				CEA0BB2F85061CD239A6D8BD /* Headers */,
-				192971EFE699A9013B132124 /* Sources */,
-				29BB885C41FC2C72F47FC5DA /* Frameworks */,
-				2A1C6E9B2CDE236E9A82A235 /* Resources */,
-			);
-			buildRules = (
-			);
-			dependencies = (
-				32D3FF11EEDC2F23EA7882DD /* PBXTargetDependency */,
-			);
-			name = NESTextDefinitions;
-			productName = NESTextDefinitions;
-			productReference = B47E6C9E9D7D324714DE1300 /* NESTextDefinitions.framework */;
-			productType = "com.apple.product-type.framework";
 		};
 /* End PBXNativeTarget section */
 
 /* Begin PBXProject section */
-		0CBBAC3ED4A98391E12433E0 /* Project object */ = {
+		428F4BC6B43097E63DB854FC /* Project object */ = {
 			isa = PBXProject;
 			attributes = {
 				LastSwiftUpdateCheck = 1600;
 				LastUpgradeCheck = 1600;
 			};
-			buildConfigurationList = 3F78A3DE31A99550637600CF /* Build configuration list for PBXProject "Blarney" */;
+			buildConfigurationList = 3FCAE7224F81B2CDCDAB88DE /* Build configuration list for PBXProject "Blarney" */;
 			compatibilityVersion = "Xcode 3.2";
 			developmentRegion = en;
 			hasScannedForEncodings = 0;
@@ -419,48 +437,50 @@
 				en,
 				Base,
 			);
-			mainGroup = DAB00C1DD36FEAD6AAE4DCAE;
+			mainGroup = 1949E43EA0B140F97233EE67;
 			minimizedProjectReferenceProxies = 0;
 			preferredProjectObjectVersion = 77;
-			productRefGroup = 8BF1FE21CA181C81DBDFEE3D /* Products */;
+			productRefGroup = DA9BDD53C3958BB7038780CE /* Products */;
 			projectDirPath = "";
 			projectRoot = "";
 			targets = (
-				4CAB867C76FDE2F12A1D722C /* NESTextCore */,
-				F86B99CCA828A0C3036ADA60 /* NESTextDefinitions */,
-				82CEF85A9FE0CCC57F9BD406 /* NESTextApp */,
-				3047116F0D83013287522B53 /* NESTextCoreTests */,
+				7D48F4A516B74F260F1487A6 /* NESTextCore */,
+				494DF174217275A4374DA9CF /* NESTextDefinitions */,
+				85F677867D02F4696D09249C /* NESTextApp */,
+				66C2EC4A3A649AB2F522536C /* NESTextCoreTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
-		2A1C6E9B2CDE236E9A82A235 /* Resources */ = {
-			isa = PBXResourcesBuildPhase;
-			buildActionMask = 2147483647;
-			files = (
-				94FBC9AD0700CE9339C37276 /* game-example.json in Resources */,
-				90F37E1B4F547F9549C98B73 /* index.json in Resources */,
-				8EB707068323A589DA4A9F3D /* example-main-table.json in Resources */,
-			);
-			runOnlyForDeploymentPostprocessing = 0;
-		};
-		3C777CB8A6D43780AACB869D /* Resources */ = {
+		01EABE29D13EBC4E711F7812 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		5003144704F3B330AF9E6B5B /* Resources */ = {
+		14ECA80F4AC3A7C9DFE498D1 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				C92F71EA95C07A5091967786 /* sample_slice.bin in Resources */,
+				1779B23FBC4BC9C8FD09CB8B /* sample_slice.bin in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		F3A8B626D43D3229DE8D7781 /* Resources */ = {
+		DCBB0DE67770CB02A153D69D /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				98D1AD14DBFFD7F2B4834A01 /* game-example.json in Resources */,
+				0DA9A5BEF01FBCD5AFE2DFB5 /* index.json in Resources */,
+				7257D6E2C5057919E7C8D438 /* zelda-eu-npc.json in Resources */,
+				FA7B9CBDA2E65540C25851CD /* example-main-table.json in Resources */,
+				2DB61438DC070243BA722060 /* zelda-npc-table.json in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EFF66DFBAFA4ACF712279C8B /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -470,114 +490,191 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
-		192971EFE699A9013B132124 /* Sources */ = {
+		1EF5F5E2AE53958A558FA69C /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				9481AB94A032071AEC3A456E /* DefinitionService.swift in Sources */,
+				DACCDB70E19F235C6CB12672 /* AppCommands.swift in Sources */,
+				1D2E873075E48CCF214D43CB /* NESTextApp.swift in Sources */,
+				ABC82485A075875342C5CB39 /* ScriptProjectDocument.swift in Sources */,
+				9B23D667B0B90CF3819612E0 /* ApplicationServices.swift in Sources */,
+				7900D6670F64889375B19675 /* ScriptTransferService.swift in Sources */,
+				349A2DEE380A55DA287F4954 /* EntryEditorViewModel.swift in Sources */,
+				D66FE30937717B7DD8118A74 /* ProjectController.swift in Sources */,
+				2CD4EF1833BD975843677E6C /* ScriptBrowserViewModel.swift in Sources */,
+				C5D767BDA6E2ACB17B81CFC7 /* EntryEditorView.swift in Sources */,
+				492F6C655AE273F7B5D0D335 /* InspectorView.swift in Sources */,
+				73562A6AB8E667082FE19B1E /* MainWindowView.swift in Sources */,
+				292EEB7DEF22CF83EDA44AC1 /* ReinsertionPreflightView.swift in Sources */,
+				417982F087FC0AB601742479 /* ScriptListView.swift in Sources */,
+				52B5B88E904D0197255CF800 /* SidebarView.swift in Sources */,
+				F5BAF8F3EA5039916B977556 /* ValidationListView.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		3D622FFEBC67FF4FC34E6BD5 /* Sources */ = {
+		24F836378FB5FD71F87D639B /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				6D70A2BAADCE3E45C3DEA81C /* DefaultTextCodecTests.swift in Sources */,
-				2A875D745F519492C6EAEB2A /* ExtractionServiceTests.swift in Sources */,
-				188803FFA79F3D84E1D0B4DA /* NESHeaderParserTests.swift in Sources */,
-				F9223F5BF1B07A0E4BC69DB3 /* ReinsertionServiceTests.swift in Sources */,
-				AD9AD892898BC92C53DC1541 /* TestHelpers.swift in Sources */,
+				801B143BE2C4AF51733747BD /* GameDefinition.swift in Sources */,
+				6C89137DB9B2176C1D1370A2 /* ExtractionService.swift in Sources */,
+				E7B359EF461344ECBEE77F32 /* PointerTable.swift in Sources */,
+				DFD7718E153B3A8A15412582 /* ScriptModels.swift in Sources */,
+				752CBDA3AE40BA5B8828432F /* TextRegion.swift in Sources */,
+				5651A90D24946B4D1A53DCA6 /* BPSWriter.swift in Sources */,
+				CA2761B91A2585F9FDA386CA /* IPSWriter.swift in Sources */,
+				C2670C495723B3EB1F2C4DBA /* PatchExportService.swift in Sources */,
+				A8C59859B500AEF5D2CF7E50 /* ScriptProject.swift in Sources */,
+				A2CAED3BD6C40DF511CE0F70 /* AddressTranslator.swift in Sources */,
+				123E96B406C2E5839E4CCA29 /* Mapper0AddressTranslator.swift in Sources */,
+				CDA2B40A8536FDB5C765E60F /* Mapper1AddressTranslator.swift in Sources */,
+				EAACDDBF3591B8E4315C0676 /* NESHeader.swift in Sources */,
+				052855D98AE43281315CBC0F /* NESHeaderParser.swift in Sources */,
+				2B4D1D21892111202879C083 /* NESRom.swift in Sources */,
+				398E25FE3A68C987DF3C82E5 /* ROMDataAccess.swift in Sources */,
+				DD5AB9A64EDB7D6EA56EE373 /* ROMFingerprinting.swift in Sources */,
+				23A3AEF4E02F62E5EAB27FCA /* ROMInfo.swift in Sources */,
+				440D7CF98D56048C78C98034 /* ROMLoader.swift in Sources */,
+				6BE12F33C3793BCB214C2BC3 /* ReinsertionReport.swift in Sources */,
+				F7A43F65B24BE13769524791 /* ReinsertionService.swift in Sources */,
+				2076BB14B022126C58D19106 /* ReinsertionStrategy.swift in Sources */,
+				0F5AAAB8CE0B0543D9580CE0 /* NESTextError.swift in Sources */,
+				3FDA2682DB34F6DEE6DF2B0E /* DefaultTextCodec.swift in Sources */,
+				9A754579CCF8513CB1257D39 /* EscapeTextSyntax.swift in Sources */,
+				FDBAA59F65C64420C78C5F33 /* TableLoader.swift in Sources */,
+				C5723BFD265877564CA51818 /* TextCodec.swift in Sources */,
+				4D8A37ACC7AC3C6B599C4508 /* TextTable.swift in Sources */,
+				E6B1D2E2D7081AF9C17E5A70 /* TextToken.swift in Sources */,
+				A9AD20FBD2E535C0AFFC8455 /* ValidationIssue.swift in Sources */,
+				5BC44C5EABD07C6379839C45 /* ValidationService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		43E67739D8592B4126E9E734 /* Sources */ = {
+		59AC5F657EFC3120693F71A7 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				B97E9FC8F6C0EA5E3F77CB57 /* GameDefinition.swift in Sources */,
-				E63E51CEF8A04CF0A623408D /* ExtractionService.swift in Sources */,
-				CA6D36E2F976AD48B2833905 /* PointerTable.swift in Sources */,
-				4AADBF4D9255D9F1B4E08E68 /* ScriptModels.swift in Sources */,
-				290C18BB96055AF04089A299 /* TextRegion.swift in Sources */,
-				78ACE0D7586F389FBD36D08F /* BPSWriter.swift in Sources */,
-				27EEA2FD630FF8EDFB76E83D /* IPSWriter.swift in Sources */,
-				BA756E2D45BB4F761A7C815B /* PatchExportService.swift in Sources */,
-				EC80171B37042A740C4B82C0 /* ScriptProject.swift in Sources */,
-				AA5F4918144CC1E6E36317D9 /* AddressTranslator.swift in Sources */,
-				140B95299474CBB4F7ABB56B /* Mapper0AddressTranslator.swift in Sources */,
-				0C057345C3F590A03229BD97 /* NESHeader.swift in Sources */,
-				7AFFCB20CDB255B62E007A61 /* NESHeaderParser.swift in Sources */,
-				A8F6CC912EE6E50DABD32154 /* NESRom.swift in Sources */,
-				57BAD58270411F66897DA4BF /* ROMDataAccess.swift in Sources */,
-				001F81FACBBCA38BF69A42F4 /* ROMFingerprinting.swift in Sources */,
-				743570B658F90AA172E2BFCF /* ROMInfo.swift in Sources */,
-				0FDFCDDE8760840D4594CA5F /* ROMLoader.swift in Sources */,
-				B41463738A3657AA75508681 /* ReinsertionReport.swift in Sources */,
-				05BC1E835AFF205F88700088 /* ReinsertionService.swift in Sources */,
-				4AA2AC026F2F6A133DDDCDAA /* ReinsertionStrategy.swift in Sources */,
-				B581EBF0537909F9391EA3AA /* NESTextError.swift in Sources */,
-				E4ED67D128B6F1F98D7C3AE6 /* DefaultTextCodec.swift in Sources */,
-				1B4CD8C8D0B293F6F27A148A /* EscapeTextSyntax.swift in Sources */,
-				AD55AC177FDF5E261936417D /* TableLoader.swift in Sources */,
-				1F09BED4BEAAA50F1425C044 /* TextCodec.swift in Sources */,
-				8516D0BC9F41BBC2C9DFFFB2 /* TextTable.swift in Sources */,
-				9DE96077A065E52A312E87F5 /* TextToken.swift in Sources */,
-				771FB3D3B343C8E4482AFEB7 /* ValidationIssue.swift in Sources */,
-				69C3E5B397C2A56686EA8487 /* ValidationService.swift in Sources */,
+				A4D6C5E206C3B755E90A6078 /* DefinitionService.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
-		90A7FB3D474E81D51027E5F3 /* Sources */ = {
+		E9DCF7DC8C58EEF918768A24 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
-				3967339142DB54993BB19155 /* AppCommands.swift in Sources */,
-				C22834185BEBD2E6638CF739 /* NESTextApp.swift in Sources */,
-				9FBD15DA7B751B846CCBB343 /* ScriptProjectDocument.swift in Sources */,
-				96BD1E5EF2DEB1A2044A3921 /* ApplicationServices.swift in Sources */,
-				245AE7C3C5D1CE71ED6BF131 /* EntryEditorViewModel.swift in Sources */,
-				68F22C1D5348EF2FAE0D2056 /* ProjectController.swift in Sources */,
-				25C9CB8720A60E173239551E /* ScriptBrowserViewModel.swift in Sources */,
-				C4FCC9F3055A42DC82EF66FF /* EntryEditorView.swift in Sources */,
-				15ACE5FFB2181CE960CF33B5 /* InspectorView.swift in Sources */,
-				945CDE3FD6C7058A639417A8 /* MainWindowView.swift in Sources */,
-				1DE6581E2B8AD7E9A24A5F01 /* ScriptListView.swift in Sources */,
-				91DE1F706630622B19D1F813 /* SidebarView.swift in Sources */,
-				C83B8F424B1B0F0046347441 /* ValidationListView.swift in Sources */,
+				4D69265C7898CFEEFEDB704A /* DefaultTextCodecTests.swift in Sources */,
+				F755DA86F362085BDA7EDEE2 /* ExtractionServiceTests.swift in Sources */,
+				80F060697C484A16748DCA92 /* Mapper1AddressTranslatorTests.swift in Sources */,
+				0CD1EEC39AE2BD346763183E /* NESHeaderParserTests.swift in Sources */,
+				15676D2022D98DB1B67E019F /* ReinsertionServiceTests.swift in Sources */,
+				6A79197A291EF13C3F078C94 /* TestHelpers.swift in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
-		32D3FF11EEDC2F23EA7882DD /* PBXTargetDependency */ = {
-			isa = PBXTargetDependency;
-			name = NESTextCore;
-			target = 4CAB867C76FDE2F12A1D722C /* NESTextCore */;
-			targetProxy = 64927A831EFA05AA7172AC45 /* PBXContainerItemProxy */;
-		};
-		74740DB964D41AA3E3E25BAD /* PBXTargetDependency */ = {
+		DFBABF7AAC604751178FD662 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = NESTextDefinitions;
-			target = F86B99CCA828A0C3036ADA60 /* NESTextDefinitions */;
-			targetProxy = 55E84F09189F742F27A841D3 /* PBXContainerItemProxy */;
+			target = 494DF174217275A4374DA9CF /* NESTextDefinitions */;
+			targetProxy = 21524110D33C14E32F2B87BC /* PBXContainerItemProxy */;
 		};
-		8E305583044299FA1AF32479 /* PBXTargetDependency */ = {
+		E0D5E8EDE56DC1033A62A611 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = NESTextCore;
-			target = 4CAB867C76FDE2F12A1D722C /* NESTextCore */;
-			targetProxy = 37F1CF36B7778F6C83CF1805 /* PBXContainerItemProxy */;
+			target = 7D48F4A516B74F260F1487A6 /* NESTextCore */;
+			targetProxy = 3F4A878CE0ED629D1720E7FA /* PBXContainerItemProxy */;
 		};
-		BF623E2723DBD361A91B35B8 /* PBXTargetDependency */ = {
+		EBC8B1B77CD516D694048305 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = NESTextCore;
-			target = 4CAB867C76FDE2F12A1D722C /* NESTextCore */;
-			targetProxy = EAB8F18C40F0E197EA7632CD /* PBXContainerItemProxy */;
+			target = 7D48F4A516B74F260F1487A6 /* NESTextCore */;
+			targetProxy = 367363A1B487927A59F49D31 /* PBXContainerItemProxy */;
+		};
+		FC74BF4EED6056F11BF9201D /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = NESTextCore;
+			target = 7D48F4A516B74F260F1487A6 /* NESTextCore */;
+			targetProxy = 7580627FC21DCDF0BB30A6F3 /* PBXContainerItemProxy */;
 		};
 /* End PBXTargetDependency section */
 
 /* Begin XCBuildConfiguration section */
-		1009AFF5A2A36A89FDF5D559 /* Debug */ = {
+		453A91B0ED5DE3921599040D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextApp;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		9880A3BF65551C1228885836 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextDefinitions;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		9978B7D2DDA6FEBF92AB9824 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextCoreTests;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Release;
+		};
+		9AFDD8456A52C48BBBA630AD /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextApp;
+				SDKROOT = macosx;
+				SWIFT_VERSION = 6.0;
+			};
+			name = Debug;
+		};
+		9DFE477B3FBEA26505760C1C /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
@@ -591,7 +688,32 @@
 			};
 			name = Debug;
 		};
-		213C82D3F9F0A638538242BC /* Release */ = {
+		A6DC19D4FFD9E1661D516482 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextCore;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Debug;
+		};
+		AFB646A879DFF11144341DF3 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -646,113 +768,7 @@
 			};
 			name = Release;
 		};
-		417CCB366DD597F9D6DB4244 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GENERATE_INFOPLIST_FILE = YES;
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextDefinitions;
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = macosx;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 6.0;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Release;
-		};
-		44C9E07B05B7C4225BC3734A /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GENERATE_INFOPLIST_FILE = YES;
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextCore;
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = macosx;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 6.0;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		88037A5F5ABB1254199CEA48 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				COMBINE_HIDPI_IMAGES = YES;
-				CURRENT_PROJECT_VERSION = 1;
-				DEFINES_MODULE = YES;
-				DYLIB_COMPATIBILITY_VERSION = 1;
-				DYLIB_CURRENT_VERSION = 1;
-				DYLIB_INSTALL_NAME_BASE = "@rpath";
-				GENERATE_INFOPLIST_FILE = YES;
-				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextDefinitions;
-				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
-				SDKROOT = macosx;
-				SKIP_INSTALL = YES;
-				SWIFT_VERSION = 6.0;
-				VERSIONING_SYSTEM = "apple-generic";
-				VERSION_INFO_PREFIX = "";
-			};
-			name = Debug;
-		};
-		8CC5829FE8521F0D9BA39715 /* Debug */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				COMBINE_HIDPI_IMAGES = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextApp;
-				SDKROOT = macosx;
-				SWIFT_VERSION = 6.0;
-			};
-			name = Debug;
-		};
-		AF291AEBC102FF4F1039892A /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextCoreTests;
-				SDKROOT = macosx;
-				SWIFT_VERSION = 6.0;
-			};
-			name = Release;
-		};
-		B875F43DEAFB7E3398B532AD /* Release */ = {
+		B35161FD0BB010D1C3D68869 /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				CLANG_ENABLE_MODULES = YES;
@@ -777,7 +793,32 @@
 			};
 			name = Release;
 		};
-		BC5C0A4BA566B01B24142E1C /* Debug */ = {
+		E766722CCCB3F303333E7C2C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_MODULES = YES;
+				CODE_SIGN_STYLE = Automatic;
+				COMBINE_HIDPI_IMAGES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEFINES_MODULE = YES;
+				DYLIB_COMPATIBILITY_VERSION = 1;
+				DYLIB_CURRENT_VERSION = 1;
+				DYLIB_INSTALL_NAME_BASE = "@rpath";
+				GENERATE_INFOPLIST_FILE = YES;
+				INSTALL_PATH = "$(LOCAL_LIBRARY_DIR)/Frameworks";
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
+				MACOSX_DEPLOYMENT_TARGET = 14.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextDefinitions;
+				PRODUCT_NAME = "$(TARGET_NAME:c99extidentifier)";
+				SDKROOT = macosx;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 6.0;
+				VERSIONING_SYSTEM = "apple-generic";
+				VERSION_INFO_PREFIX = "";
+			};
+			name = Release;
+		};
+		F0A3CB4F0180E83A6FAA3284 /* Debug */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
 				ALWAYS_SEARCH_USER_PATHS = NO;
@@ -839,72 +880,55 @@
 			};
 			name = Debug;
 		};
-		E612A7CA7A52410321AB6372 /* Release */ = {
-			isa = XCBuildConfiguration;
-			buildSettings = {
-				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
-				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
-				CLANG_ENABLE_MODULES = YES;
-				CODE_SIGN_STYLE = Automatic;
-				COMBINE_HIDPI_IMAGES = YES;
-				GENERATE_INFOPLIST_FILE = YES;
-				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/../Frameworks @loader_path/../Frameworks";
-				MACOSX_DEPLOYMENT_TARGET = 14.0;
-				PRODUCT_BUNDLE_IDENTIFIER = com.blarney.NESTextApp;
-				SDKROOT = macosx;
-				SWIFT_VERSION = 6.0;
-			};
-			name = Release;
-		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
-		22244A16B28019FC63A4CC85 /* Build configuration list for PBXNativeTarget "NESTextCoreTests" */ = {
+		17CCBF37AED087D817377DD6 /* Build configuration list for PBXNativeTarget "NESTextCore" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				AF291AEBC102FF4F1039892A /* Release */,
-				1009AFF5A2A36A89FDF5D559 /* Debug */,
+				B35161FD0BB010D1C3D68869 /* Release */,
+				A6DC19D4FFD9E1661D516482 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		3F78A3DE31A99550637600CF /* Build configuration list for PBXProject "Blarney" */ = {
+		3FCAE7224F81B2CDCDAB88DE /* Build configuration list for PBXProject "Blarney" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				BC5C0A4BA566B01B24142E1C /* Debug */,
-				213C82D3F9F0A638538242BC /* Release */,
+				F0A3CB4F0180E83A6FAA3284 /* Debug */,
+				AFB646A879DFF11144341DF3 /* Release */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		8C5F813857FE29051A266579 /* Build configuration list for PBXNativeTarget "NESTextCore" */ = {
+		5C9C1C4DA6787BED00EB6C03 /* Build configuration list for PBXNativeTarget "NESTextDefinitions" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				B875F43DEAFB7E3398B532AD /* Release */,
-				44C9E07B05B7C4225BC3734A /* Debug */,
+				E766722CCCB3F303333E7C2C /* Release */,
+				9880A3BF65551C1228885836 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		E572E730A014A57AC2C07EA5 /* Build configuration list for PBXNativeTarget "NESTextDefinitions" */ = {
+		7422172ECCEC706ABA7BC664 /* Build configuration list for PBXNativeTarget "NESTextApp" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				417CCB366DD597F9D6DB4244 /* Release */,
-				88037A5F5ABB1254199CEA48 /* Debug */,
+				453A91B0ED5DE3921599040D /* Release */,
+				9AFDD8456A52C48BBBA630AD /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
-		F39076557FC97451671F889E /* Build configuration list for PBXNativeTarget "NESTextApp" */ = {
+		F4AE3E4D6B0B1C7033684921 /* Build configuration list for PBXNativeTarget "NESTextCoreTests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
-				E612A7CA7A52410321AB6372 /* Release */,
-				8CC5829FE8521F0D9BA39715 /* Debug */,
+				9978B7D2DDA6FEBF92AB9824 /* Release */,
+				9DFE477B3FBEA26505760C1C /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
 	};
-	rootObject = 0CBBAC3ED4A98391E12433E0 /* Project object */;
+	rootObject = 428F4BC6B43097E63DB854FC /* Project object */;
 }
